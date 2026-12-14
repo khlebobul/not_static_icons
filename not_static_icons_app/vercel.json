@@ -1,4 +1,7 @@
 {
+  "installCommand": "if [ ! -d flutter ]; then git clone --depth 1 --branch 3.50.2 https://github.com/flutter/flutter.git flutter; fi && git -C flutter fetch --depth 1 origin tag 3.50.2 && git -C flutter checkout --detach 3.50.2 && flutter/bin/flutter config --enable-web",
+  "buildCommand": "flutter/bin/flutter build web --release",
+  "outputDirectory": "build/web",
   "headers": [
     {
       "source": "/(.*)",
@@ -28,4 +31,4 @@
       ]
     }
   ]
-} 
+}

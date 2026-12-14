@@ -35,7 +35,15 @@ Follow nearby icons for acronym/number capitalization. Public widget names are A
 - Do not bump versions, refresh locks, or run `make all` while merely adding an icon; `make all` performs release mutations.
 - Format touched Dart files and run package analysis before handoff.
 
-## Commands
+## Vercel Web Deployment
+
+- Set the Vercel Root Directory to `not_static_icons_app` and include files outside the root directory so the `not_static_icons` path dependency resolves.
+- `not_static_icons_app/vercel.json` defines installation, the release build command, and the `build/web` output directory, overriding dashboard build settings.
+- CI uses Flutter `3.50.2`; update the clone, fetch, and checkout versions together when upgrading.
+- Web builds do not need Android, Chrome, or Linux desktop tooling. Do not gate installation on `flutter doctor`.
+- Use `flutter build web --release`; omit the removed `--web-renderer` and `--pwa-strategy` options.
+
+## Local Commands
 
 ```bash
 dart format <touched-dart-files>
