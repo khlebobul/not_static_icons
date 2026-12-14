@@ -1,3 +1,17 @@
+## 0.55.0
+
+#### New icons
+
+* Added 153 animated Lucide icons from `app-window-plus` through `guitar-electric`, including axis arrows, carets and chevrons, circle letters, currencies, food, buildings, diagrams, and graph families.
+* Registered all new icons in the public exports and searchable demo.
+* Updated the Lucide coverage checklist.
+
+#### Improvements
+
+* Replaced deprecated Flutter Material imports with Flutter widgets in the icon package.
+* Migrated the example and web demo to the standalone `material_ui` package.
+* Icons inherit their color from the nearest `IconTheme` when no explicit color is set.
+
 ## 0.54.0
 
 #### New icons

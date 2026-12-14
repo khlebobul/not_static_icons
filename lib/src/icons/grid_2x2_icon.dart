@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import '../core/animated_svg_icon_base.dart';
 
 /// Animated Grid 2x2 Icon - Grid pulses

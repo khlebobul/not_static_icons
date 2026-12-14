@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import '../core/animated_svg_icon_base.dart';
 
 /// Between Horizontal End - two stacked blocks on the left, arrow at right indicating end (→)

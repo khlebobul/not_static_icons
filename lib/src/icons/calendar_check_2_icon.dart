@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import '../core/animated_svg_icon_base.dart';
 
 /// Animated Calendar Check 2 Icon - Checkmark draws itself

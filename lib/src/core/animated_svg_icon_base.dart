@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 /// Controller for programmatic control of AnimatedSVGIcon animations.
 ///
@@ -237,9 +237,11 @@ class AnimatedSVGIconState extends State<AnimatedSVGIcon>
 
   @override
   Widget build(BuildContext context) {
-    final effectiveColor =
-        widget.color ?? Theme.of(context).iconTheme.color ?? Colors.black87;
-    final effectiveHoverColor = widget.hoverColor ?? Colors.grey;
+    final theme = context.dependOnInheritedWidgetOfExactType<IconTheme>();
+    final effectiveColor = widget.color ??
+        theme?.data.resolve(context).color ??
+        const Color(0xDD000000);
+    final effectiveHoverColor = widget.hoverColor ?? const Color(0xFF9E9E9E);
 
     Widget child = AnimatedBuilder(
       animation: _animation,

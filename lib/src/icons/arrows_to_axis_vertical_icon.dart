@@ -1,0 +1,62 @@
+import 'package:flutter/widgets.dart';
+
+import '../core/draw_icon_base.dart';
+
+class ArrowsToAxisVerticalIcon extends DrawIconBase {
+  const ArrowsToAxisVerticalIcon({
+    super.key,
+    super.size,
+    super.color,
+    super.hoverColor,
+    super.animationDuration,
+    super.strokeWidth,
+    super.reverseOnExit,
+    super.enableTouchInteraction,
+    super.infiniteLoop,
+    super.onTap,
+    super.interactive,
+    super.controller,
+  });
+
+  static final _paths = <Path>[
+    Path()
+      ..moveTo(12, 22)
+      ..lineTo(12, 2),
+    Path()
+      ..moveTo(16, 12)
+      ..lineTo(22, 12),
+    Path()
+      ..moveTo(19, 15)
+      ..lineTo(16, 12)
+      ..lineTo(19, 9),
+    Path()
+      ..moveTo(2, 12)
+      ..lineTo(8, 12),
+    Path()
+      ..moveTo(5, 15)
+      ..lineTo(8, 12)
+      ..lineTo(5, 9),
+  ];
+
+  @override
+  List<Path> get paths => _paths.map(Path.from).toList();
+
+  @override
+  String get animationDescription => 'Both sides move toward the axis';
+
+  @override
+  void paintIcon(Canvas canvas, Paint paint, double animationValue) {
+    final pulse = iconPulse(animationValue);
+    canvas.drawPath(_paths[0], paint);
+    canvas.save();
+    canvas.translate(pulse * 0.85, 0);
+    canvas.drawPath(_paths[4], paint);
+    canvas.drawPath(_paths[3], paint);
+    canvas.restore();
+    canvas.save();
+    canvas.translate(pulse * -0.85, 0);
+    canvas.drawPath(_paths[2], paint);
+    canvas.drawPath(_paths[1], paint);
+    canvas.restore();
+  }
+}

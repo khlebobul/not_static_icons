@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import '../core/badge_base_icon.dart';
 
 /// Animated Badge Plus Icon - Outline rotates around the plus symbol

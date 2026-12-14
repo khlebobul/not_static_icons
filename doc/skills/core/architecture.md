@@ -31,7 +31,7 @@ Icon widget
         → CustomPainter.paint(Canvas, Size)
 ```
 
-`AnimatedSVGIconState` owns gestures, hover state, animation lifecycle, effective color, and external controller attachment. Individual icons own only defaults, animation description, and drawing.
+`AnimatedSVGIconState` owns gestures, hover state, animation lifecycle, effective color, and external controller attachment. Individual icons own only defaults, animation description, and drawing. The effective color uses the closest Flutter `IconTheme` when the caller leaves `color` unset. The example and showcase use the standalone `material_ui` package for Material widgets.
 
 Folder variants share their outline and painter through `FolderIconBase`; each public folder widget still lives in its own icon file.
 

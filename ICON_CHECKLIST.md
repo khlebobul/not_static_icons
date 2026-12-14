@@ -1,7 +1,7 @@
 # Lucide Icons Checklist
-Generated on 2026-09-05T05:20:19.002454Z UTC.
+Generated on 2026-12-14T05:29:09.201288Z UTC.
 
-## ✅ Existing Icons (827)
+## ✅ Existing Icons (957)
 - [x] `a-arrow-down`
 - [x] `a-arrow-up`
 - [x] `a-large-small`
@@ -16,7 +16,6 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `alarm-clock-off`
 - [x] `alarm-clock-plus`
 - [x] `alarm-smoke`
-- [x] `album`
 - [x] `align-center-horizontal`
 - [x] `align-center-vertical`
 - [x] `align-end-horizontal`
@@ -50,11 +49,14 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `aperture`
 - [x] `app-window`
 - [x] `app-window-mac`
+- [x] `app-window-plus`
 - [x] `apple`
 - [x] `archive`
-- [x] `archive-restore`
+- [x] `archive-arrow-down`
+- [x] `archive-arrow-up`
 - [x] `archive-x`
 - [x] `armchair`
+- [x] `armenian-dram`
 - [x] `arrow-big-down`
 - [x] `arrow-big-down-dash`
 - [x] `arrow-big-left`
@@ -97,8 +99,17 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `arrow-up-to-line`
 - [x] `arrow-up-wide-narrow`
 - [x] `arrow-up-z-a`
+- [x] `arrows-from-axis-dashed-horizontal`
+- [x] `arrows-from-axis-dashed-vertical`
+- [x] `arrows-from-axis-horizontal`
+- [x] `arrows-from-axis-vertical`
+- [x] `arrows-to-axis-dashed-horizontal`
+- [x] `arrows-to-axis-dashed-vertical`
+- [x] `arrows-to-axis-horizontal`
+- [x] `arrows-to-axis-vertical`
 - [x] `arrows-up-from-line`
 - [x] `asterisk`
+- [x] `asterism`
 - [x] `astroid`
 - [x] `at-sign`
 - [x] `atom`
@@ -106,17 +117,20 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `audio-lines-off`
 - [x] `audio-lines-x`
 - [x] `audio-waveform`
+- [x] `avocado`
 - [x] `award`
 - [x] `axe`
 - [x] `axis-3d`
+- [x] `azerbaijani-manat`
 - [x] `baby`
 - [x] `backpack`
+- [x] `bacon`
 - [x] `badge`
-- [x] `badge-alert`
 - [x] `badge-cent`
 - [x] `badge-check`
 - [x] `badge-dollar-sign`
 - [x] `badge-euro`
+- [x] `badge-exclamation-point`
 - [x] `badge-indian-rupee`
 - [x] `badge-info`
 - [x] `badge-japanese-yen`
@@ -130,10 +144,12 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `badge-turkish-lira`
 - [x] `badge-x`
 - [x] `baggage-claim`
+- [x] `ball-wave`
 - [x] `balloon`
 - [x] `ban`
 - [x] `banana`
 - [x] `bandage`
+- [x] `bangladeshi-taka`
 - [x] `banknote`
 - [x] `banknote-arrow-down`
 - [x] `banknote-arrow-up`
@@ -145,11 +161,11 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `bath`
 - [x] `battery`
 - [x] `battery-charging`
+- [x] `battery-exclamation-point`
 - [x] `battery-full`
 - [x] `battery-low`
 - [x] `battery-medium`
 - [x] `battery-plus`
-- [x] `battery-warning`
 - [x] `beaker`
 - [x] `bean`
 - [x] `bean-off`
@@ -160,6 +176,7 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `beef-off`
 - [x] `beer`
 - [x] `beer-off`
+- [x] `belarusian-ruble`
 - [x] `bell`
 - [x] `bell-check`
 - [x] `bell-dot`
@@ -188,25 +205,24 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `bluetooth-connected`
 - [x] `bluetooth-off`
 - [x] `bluetooth-searching`
-- [x] `bold`
 - [x] `bolt`
 - [x] `bomb`
 - [x] `bone`
 - [x] `bone-fracture`
 - [x] `book`
 - [x] `book-a`
-- [x] `book-alert`
 - [x] `book-audio`
+- [x] `book-bookmark`
 - [x] `book-check`
 - [x] `book-copy`
 - [x] `book-dashed`
 - [x] `book-down`
+- [x] `book-exclamation-point`
 - [x] `book-headphones`
 - [x] `book-heart`
 - [x] `book-image`
 - [x] `book-key`
 - [x] `book-lock`
-- [x] `book-marked`
 - [x] `book-minus`
 - [x] `book-open`
 - [x] `book-open-check`
@@ -227,24 +243,33 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `bookmark-x`
 - [x] `boom-box`
 - [x] `bot`
+- [x] `bot-check`
 - [x] `bot-message-square`
+- [x] `bot-minus`
 - [x] `bot-off`
+- [x] `bot-plus`
+- [x] `bot-x`
 - [x] `bottle-wine`
 - [x] `bow-arrow`
 - [x] `box`
+- [x] `box-dashed`
 - [x] `boxes`
+- [x] `boxes-linked`
 - [x] `braces`
 - [x] `brackets`
 - [x] `brain`
 - [x] `brain-circuit`
 - [x] `brain-cog`
+- [x] `brain-off`
 - [x] `brick-wall`
 - [x] `brick-wall-fire`
 - [x] `brick-wall-shield`
+- [x] `bridge`
 - [x] `briefcase`
 - [x] `briefcase-business`
 - [x] `briefcase-conveyor-belt`
 - [x] `briefcase-medical`
+- [x] `briefcase-plus`
 - [x] `bring-to-front`
 - [x] `broccoli`
 - [x] `broom`
@@ -256,7 +281,8 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `bug-off`
 - [x] `bug-play`
 - [x] `building`
-- [x] `building-2`
+- [x] `building-complex`
+- [x] `building-complex-plus`
 - [x] `bus`
 - [x] `bus-front`
 - [x] `cable`
@@ -267,9 +293,13 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `calendar`
 - [x] `calendar-1`
 - [x] `calendar-arrow-down`
+- [x] `calendar-arrow-left`
+- [x] `calendar-arrow-right`
 - [x] `calendar-arrow-up`
 - [x] `calendar-check`
 - [x] `calendar-check-2`
+- [x] `calendar-chevrons-left`
+- [x] `calendar-chevrons-right`
 - [x] `calendar-clock`
 - [x] `calendar-cog`
 - [x] `calendar-days`
@@ -288,11 +318,14 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `calendars`
 - [x] `camera`
 - [x] `camera-off`
+- [x] `can`
+- [x] `can-soda`
 - [x] `candy`
 - [x] `candy-cane`
 - [x] `candy-off`
 - [x] `cannabis`
 - [x] `cannabis-off`
+- [x] `cap`
 - [x] `captions`
 - [x] `captions-off`
 - [x] `car`
@@ -301,7 +334,17 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `car-taxi-front`
 - [x] `caravan`
 - [x] `card-sim`
+- [x] `carets-from-axis-dashed-horizontal`
+- [x] `carets-from-axis-dashed-vertical`
+- [x] `carets-from-axis-horizontal`
+- [x] `carets-from-axis-vertical`
+- [x] `carets-to-axis-dashed-horizontal`
+- [x] `carets-to-axis-dashed-vertical`
+- [x] `carets-to-axis-horizontal`
+- [x] `carets-to-axis-vertical`
 - [x] `carrot`
+- [x] `carton`
+- [x] `carton-off`
 - [x] `case-lower`
 - [x] `case-sensitive`
 - [x] `case-upper`
@@ -311,12 +354,14 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `cat`
 - [x] `cctv`
 - [x] `cctv-off`
+- [x] `certificate`
 - [x] `chart-area`
 - [x] `chart-bar`
 - [x] `chart-bar-big`
 - [x] `chart-bar-decreasing`
 - [x] `chart-bar-increasing`
 - [x] `chart-bar-stacked`
+- [x] `chart-bell-curve`
 - [x] `chart-candlestick`
 - [x] `chart-column`
 - [x] `chart-column-big`
@@ -332,11 +377,14 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `chart-no-axes-combined`
 - [x] `chart-no-axes-gantt`
 - [x] `chart-pie`
+- [x] `chart-quadrant`
+- [x] `chart-radar`
 - [x] `chart-scatter`
 - [x] `chart-spline`
 - [x] `check`
 - [x] `check-check`
 - [x] `check-line`
+- [x] `cheese`
 - [x] `chef-hat`
 - [x] `cherry`
 - [x] `chess-bishop`
@@ -353,33 +401,48 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `chevron-up`
 - [x] `chevrons-down`
 - [x] `chevrons-down-up`
+- [x] `chevrons-from-axis-dashed-horizontal`
+- [x] `chevrons-from-axis-dashed-vertical`
+- [x] `chevrons-from-axis-horizontal`
+- [x] `chevrons-from-axis-vertical`
 - [x] `chevrons-left`
 - [x] `chevrons-left-right`
 - [x] `chevrons-left-right-ellipsis`
 - [x] `chevrons-right`
 - [x] `chevrons-right-left`
+- [x] `chevrons-to-axis-dashed-horizontal`
+- [x] `chevrons-to-axis-dashed-vertical`
+- [x] `chevrons-to-axis-horizontal`
+- [x] `chevrons-to-axis-vertical`
 - [x] `chevrons-up`
 - [x] `chevrons-up-down`
+- [x] `chocolate-bar`
 - [x] `church`
 - [x] `cigarette`
 - [x] `cigarette-off`
+- [x] `cinema`
 - [x] `circle`
-- [x] `circle-alert`
 - [x] `circle-arrow-down`
+- [x] `circle-arrow-down-left-exit`
+- [x] `circle-arrow-down-right-exit`
 - [x] `circle-arrow-left`
-- [x] `circle-arrow-out-down-left`
-- [x] `circle-arrow-out-down-right`
-- [x] `circle-arrow-out-up-left`
-- [x] `circle-arrow-out-up-right`
 - [x] `circle-arrow-right`
 - [x] `circle-arrow-up`
+- [x] `circle-arrow-up-left-exit`
+- [x] `circle-arrow-up-right-exit`
+- [x] `circle-bounce`
 - [x] `circle-check`
 - [x] `circle-check-big`
 - [x] `circle-chevron-down`
 - [x] `circle-chevron-left`
 - [x] `circle-chevron-right`
 - [x] `circle-chevron-up`
+- [x] `circle-chevrons-down`
+- [x] `circle-chevrons-left`
+- [x] `circle-chevrons-right`
+- [x] `circle-chevrons-up`
 - [x] `circle-dashed`
+- [x] `circle-dashed-check`
 - [x] `circle-divide`
 - [x] `circle-dollar-sign`
 - [x] `circle-dot`
@@ -387,15 +450,44 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `circle-ellipsis`
 - [x] `circle-equal`
 - [x] `circle-euro`
+- [x] `circle-exclamation-point`
 - [x] `circle-fading-arrow-up`
+- [x] `circle-fading-check`
+- [x] `circle-fading-play`
 - [x] `circle-fading-plus`
 - [x] `circle-gauge`
+- [x] `circle-letter-a`
+- [x] `circle-letter-b`
+- [x] `circle-letter-c`
+- [x] `circle-letter-d`
+- [x] `circle-letter-e`
+- [x] `circle-letter-f`
+- [x] `circle-letter-g`
+- [x] `circle-letter-h`
+- [x] `circle-letter-i`
+- [x] `circle-letter-j`
+- [x] `circle-letter-k`
+- [x] `circle-letter-l`
+- [x] `circle-letter-m`
+- [x] `circle-letter-n`
+- [x] `circle-letter-o`
+- [x] `circle-letter-p`
+- [x] `circle-letter-p-off`
+- [x] `circle-letter-q`
+- [x] `circle-letter-r`
+- [x] `circle-letter-s`
+- [x] `circle-letter-t`
+- [x] `circle-letter-u`
+- [x] `circle-letter-v`
+- [x] `circle-letter-w`
+- [x] `circle-letter-x`
+- [x] `circle-letter-y`
+- [x] `circle-letter-z`
 - [x] `circle-minus`
 - [x] `circle-off`
-- [x] `circle-parking`
-- [x] `circle-parking-off`
 - [x] `circle-pause`
 - [x] `circle-percent`
+- [x] `circle-person-arms-spread`
 - [x] `circle-pile`
 - [x] `circle-play`
 - [x] `circle-plus`
@@ -405,6 +497,7 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `circle-slash`
 - [x] `circle-slash-2`
 - [x] `circle-small`
+- [x] `circle-speed-lines`
 - [x] `circle-star`
 - [x] `circle-stop`
 - [x] `circle-user`
@@ -413,6 +506,9 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `circuit-board`
 - [x] `citrus`
 - [x] `clapperboard`
+- [x] `clef-alto`
+- [x] `clef-bass`
+- [x] `clef-treble`
 - [x] `clipboard`
 - [x] `clipboard-check`
 - [x] `clipboard-clock`
@@ -438,22 +534,22 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `clock-7`
 - [x] `clock-8`
 - [x] `clock-9`
-- [x] `clock-alert`
 - [x] `clock-arrow-down`
 - [x] `clock-arrow-left`
 - [x] `clock-arrow-right`
 - [x] `clock-arrow-up`
 - [x] `clock-check`
+- [x] `clock-exclamation-point`
 - [x] `clock-fading`
 - [x] `clock-plus`
 - [x] `closed-caption`
 - [x] `cloud`
-- [x] `cloud-alert`
 - [x] `cloud-backup`
 - [x] `cloud-check`
 - [x] `cloud-cog`
 - [x] `cloud-download`
 - [x] `cloud-drizzle`
+- [x] `cloud-exclamation-point`
 - [x] `cloud-fog`
 - [x] `cloud-hail`
 - [x] `cloud-lightning`
@@ -500,7 +596,6 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `copy-slash`
 - [x] `copy-x`
 - [x] `copyleft`
-- [x] `copyright`
 - [x] `corner-down-left`
 - [x] `corner-down-right`
 - [x] `corner-left-down`
@@ -510,11 +605,13 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `corner-up-left`
 - [x] `corner-up-right`
 - [x] `cpu`
+- [x] `cpu-ai`
 - [x] `creative-commons`
 - [x] `credit-card`
 - [x] `credit-card-check`
 - [x] `credit-card-minus`
 - [x] `credit-card-plus`
+- [x] `credit-card-reader`
 - [x] `credit-card-x`
 - [x] `croissant`
 - [x] `crop`
@@ -523,6 +620,7 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `crown`
 - [x] `cuboid`
 - [x] `cup-soda`
+- [x] `cupcake`
 - [x] `currency`
 - [x] `cylinder`
 - [x] `dam`
@@ -531,6 +629,7 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `database-arrow-up`
 - [x] `database-backup`
 - [x] `database-check`
+- [x] `database-cog`
 - [x] `database-minus`
 - [x] `database-plus`
 - [x] `database-search`
@@ -540,6 +639,9 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `decimals-arrow-right`
 - [x] `delete`
 - [x] `dessert`
+- [x] `diagram-flow-horizontal`
+- [x] `diagram-flow-vertical`
+- [x] `diagram-sankey`
 - [x] `diameter`
 - [x] `diamond`
 - [x] `diamond-minus`
@@ -562,11 +664,16 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `dna-off`
 - [x] `dock`
 - [x] `dog`
+- [x] `doghouse`
 - [x] `dollar-sign`
+- [x] `dome`
 - [x] `donut`
 - [x] `door-closed`
+- [x] `door-closed-cog`
 - [x] `door-closed-locked`
+- [x] `door-closed-package`
 - [x] `door-open`
+- [x] `door-stairwell`
 - [x] `dot`
 - [x] `download`
 - [x] `drafting-compass`
@@ -581,23 +688,31 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `dumbbell`
 - [x] `ear`
 - [x] `ear-off`
+- [x] `earbuds`
+- [x] `earbuds-off`
 - [x] `earth`
 - [x] `earth-lock`
 - [x] `eclipse`
 - [x] `egg`
 - [x] `egg-fried`
 - [x] `egg-off`
+- [x] `eighth-note`
+- [x] `eighth-notes`
 - [x] `eject`
 - [x] `ellipse`
 - [x] `ellipsis`
 - [x] `ellipsis-vertical`
+- [x] `emirati-dirham`
+- [x] `engine`
 - [x] `equal`
 - [x] `equal-approximately`
+- [x] `equal-approximately-not`
 - [x] `equal-not`
 - [x] `eraser`
 - [x] `ethernet-port`
 - [x] `euro`
 - [x] `ev-charger`
+- [x] `exclamation-mark`
 - [x] `expand`
 - [x] `external-link`
 - [x] `eye`
@@ -614,6 +729,7 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `factory`
 - [x] `fan`
 - [x] `fast-forward`
+- [x] `faucet`
 - [x] `feather`
 - [x] `fence`
 - [x] `ferris-wheel`
@@ -634,6 +750,7 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `file-code`
 - [x] `file-code-corner`
 - [x] `file-cog`
+- [x] `file-database`
 - [x] `file-diff`
 - [x] `file-digit`
 - [x] `file-down`
@@ -692,13 +809,9 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `flask-conical`
 - [x] `flask-conical-off`
 - [x] `flask-round`
-- [x] `flip-horizontal-2`
-- [x] `flip-vertical-2`
 - [x] `flower`
 - [x] `flower-2`
 - [x] `focus`
-- [x] `fold-horizontal`
-- [x] `fold-vertical`
 - [x] `folder`
 - [x] `folder-archive`
 - [x] `folder-bookmark`
@@ -717,11 +830,13 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `folder-key`
 - [x] `folder-lock`
 - [x] `folder-minus`
+- [x] `folder-network`
 - [x] `folder-open`
 - [x] `folder-open-dot`
 - [x] `folder-output`
 - [x] `folder-pen`
 - [x] `folder-plus`
+- [x] `folder-plus-corner`
 - [x] `folder-root`
 - [x] `folder-search`
 - [x] `folder-search-2`
@@ -729,6 +844,8 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `folder-sync`
 - [x] `folder-tree`
 - [x] `folder-up`
+- [x] `folder-user`
+- [x] `folder-users`
 - [x] `folder-x`
 - [x] `folders`
 - [x] `footprints`
@@ -750,10 +867,14 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `gamepad`
 - [x] `gamepad-2`
 - [x] `gamepad-directional`
+- [x] `gap-horizontal`
+- [x] `gap-vertical`
 - [x] `gauge`
 - [x] `gavel`
 - [x] `gem`
 - [x] `georgian-lari`
+- [x] `germ`
+- [x] `germ-off`
 - [x] `ghost`
 - [x] `gift`
 - [x] `git-branch`
@@ -776,25 +897,35 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `glass-water`
 - [x] `glasses`
 - [x] `globe`
+- [x] `globe-ban`
 - [x] `globe-check`
+- [x] `globe-code`
 - [x] `globe-lock`
 - [x] `globe-off`
+- [x] `globe-plus`
 - [x] `globe-x`
 - [x] `goal`
 - [x] `gpu`
 - [x] `graduation-cap`
 - [x] `grape`
+- [x] `graph-hub`
+- [x] `graph-path`
+- [x] `graph-ring`
+- [x] `graph-star`
 - [x] `grid-2x2`
 - [x] `grid-2x2-check`
 - [x] `grid-2x2-plus`
 - [x] `grid-2x2-x`
 - [x] `grid-3x2`
 - [x] `grid-3x3`
+- [x] `grid-3x3-off`
 - [x] `grip`
 - [x] `grip-horizontal`
 - [x] `grip-vertical`
+- [x] `groceries`
 - [x] `group`
 - [x] `guitar`
+- [x] `guitar-electric`
 - [x] `hash`
 - [x] `heart`
 - [x] `house`
@@ -825,12 +956,12 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [x] `sun`
 - [x] `swords`
 - [x] `trash`
-- [x] `trash-2`
 - [x] `undo-2`
 - [x] `venus`
 - [x] `x`
 
-## ➕ New Icons to Add (964)
+## ➕ New Icons to Add (1147)
+- [ ] `half-note`
 - [ ] `ham`
 - [ ] `hamburger`
 - [ ] `hammer`
@@ -842,7 +973,9 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `hand-helping`
 - [ ] `hand-metal`
 - [ ] `hand-platter`
+- [ ] `hand-truck`
 - [ ] `handbag`
+- [ ] `handle-bottom-right`
 - [ ] `handshake`
 - [ ] `hard-drive`
 - [ ] `hard-drive-download`
@@ -852,7 +985,6 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `haze`
 - [ ] `hd`
 - [ ] `hdmi-port`
-- [ ] `heading`
 - [ ] `heading-1`
 - [ ] `heading-2`
 - [ ] `heading-3`
@@ -873,15 +1005,24 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `helicopter`
 - [ ] `hexagon`
 - [ ] `highlighter`
+- [ ] `hiking-stick`
+- [ ] `hockey-stick`
+- [ ] `hole`
 - [ ] `hop`
 - [ ] `hop-off`
 - [ ] `hospital`
+- [ ] `hot-air-balloon`
 - [ ] `hotel`
 - [ ] `hourglass`
+- [ ] `hourglass-cog`
+- [ ] `house-arrow-left`
+- [ ] `house-arrow-right`
+- [ ] `house-cog`
 - [ ] `house-heart`
 - [ ] `house-plug`
 - [ ] `house-plus`
 - [ ] `house-wifi`
+- [ ] `houses`
 - [ ] `ice-cream-bowl`
 - [ ] `ice-cream-cone`
 - [ ] `id-card`
@@ -904,15 +1045,19 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `italic`
 - [ ] `iteration-ccw`
 - [ ] `iteration-cw`
+- [ ] `iv-bag`
+- [ ] `jacket`
 - [ ] `japanese-yen`
 - [ ] `joystick`
 - [ ] `kanban`
 - [ ] `kayak`
+- [ ] `kazakh-tenge`
 - [ ] `key`
 - [ ] `key-round`
 - [ ] `key-square`
 - [ ] `keyboard-music`
 - [ ] `keyboard-off`
+- [ ] `lambda`
 - [ ] `lamp`
 - [ ] `lamp-ceiling`
 - [ ] `lamp-desk`
@@ -925,6 +1070,7 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `laptop`
 - [ ] `laptop-minimal`
 - [ ] `laptop-minimal-check`
+- [ ] `laser`
 - [ ] `lasso`
 - [ ] `lasso-select`
 - [ ] `layer-arrow-down`
@@ -934,9 +1080,13 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `layers-arrow-up`
 - [ ] `layers-minus`
 - [ ] `layers-plus`
+- [ ] `layout-arrow-down`
+- [ ] `layout-arrow-right`
 - [ ] `layout-dashboard`
 - [ ] `layout-freeform`
 - [ ] `layout-grid`
+- [ ] `layout-grid-circles`
+- [ ] `layout-grid-plus`
 - [ ] `layout-list`
 - [ ] `layout-panel-left`
 - [ ] `layout-panel-top`
@@ -944,15 +1094,49 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `leaf`
 - [ ] `leafy-green`
 - [ ] `lectern`
+- [ ] `lens`
 - [ ] `lens-concave`
 - [ ] `lens-convex`
+- [ ] `letter-a`
+- [ ] `letter-b`
+- [ ] `letter-c`
+- [ ] `letter-d`
+- [ ] `letter-e`
+- [ ] `letter-f`
+- [ ] `letter-g`
+- [ ] `letter-h`
+- [ ] `letter-i`
+- [ ] `letter-j`
+- [ ] `letter-k`
+- [ ] `letter-l`
+- [ ] `letter-m`
+- [ ] `letter-n`
+- [ ] `letter-o`
+- [ ] `letter-p`
+- [ ] `letter-q`
+- [ ] `letter-r`
+- [ ] `letter-s`
+- [ ] `letter-spacing`
+- [ ] `letter-t`
+- [ ] `letter-u`
+- [ ] `letter-v`
+- [ ] `letter-w`
+- [ ] `letter-x`
+- [ ] `letter-y`
+- [ ] `letter-z`
+- [ ] `letters`
 - [ ] `library`
 - [ ] `library-big`
 - [ ] `life-buoy`
 - [ ] `ligature`
 - [ ] `lightbulb`
 - [ ] `lightbulb-off`
+- [ ] `lighthouse`
+- [ ] `line-dot-bottom-vertical`
+- [ ] `line-dot-left-horizontal`
 - [ ] `line-dot-right-horizontal`
+- [ ] `line-dot-top-vertical`
+- [ ] `line-height`
 - [ ] `line-squiggle`
 - [ ] `line-style`
 - [ ] `link`
@@ -1002,15 +1186,18 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `mail-badge`
 - [ ] `mail-check`
 - [ ] `mail-clock`
+- [ ] `mail-dot`
+- [ ] `mail-exclamation-point`
 - [ ] `mail-minus`
 - [ ] `mail-open`
+- [ ] `mail-pen`
 - [ ] `mail-plus`
 - [ ] `mail-question-mark`
 - [ ] `mail-search`
-- [ ] `mail-warning`
 - [ ] `mail-x`
 - [ ] `mailbox`
 - [ ] `mails`
+- [ ] `mango`
 - [ ] `map-pin`
 - [ ] `map-pin-check`
 - [ ] `map-pin-check-inside`
@@ -1025,6 +1212,13 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `map-pin-x`
 - [ ] `map-pin-x-inside`
 - [ ] `map-pinned`
+- [ ] `margin`
+- [ ] `margin-bottom`
+- [ ] `margin-horizontal`
+- [ ] `margin-left`
+- [ ] `margin-right`
+- [ ] `margin-top`
+- [ ] `margin-vertical`
 - [ ] `mars-stroke`
 - [ ] `martini`
 - [ ] `maximize`
@@ -1040,13 +1234,14 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `message-circle-code`
 - [ ] `message-circle-dashed`
 - [ ] `message-circle-dashed-check`
+- [ ] `message-circle-exclamation-point`
 - [ ] `message-circle-heart`
 - [ ] `message-circle-more`
 - [ ] `message-circle-off`
 - [ ] `message-circle-plus`
 - [ ] `message-circle-question-mark`
 - [ ] `message-circle-reply`
-- [ ] `message-circle-warning`
+- [ ] `message-circle-text`
 - [ ] `message-circle-x`
 - [ ] `message-square`
 - [ ] `message-square-check`
@@ -1054,6 +1249,7 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `message-square-dashed`
 - [ ] `message-square-diff`
 - [ ] `message-square-dot`
+- [ ] `message-square-exclamation-point`
 - [ ] `message-square-heart`
 - [ ] `message-square-lock`
 - [ ] `message-square-more`
@@ -1063,8 +1259,8 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `message-square-reply`
 - [ ] `message-square-share`
 - [ ] `message-square-text`
-- [ ] `message-square-warning`
 - [ ] `message-square-x`
+- [ ] `messages-circle`
 - [ ] `messages-square`
 - [ ] `metronome`
 - [ ] `mic`
@@ -1084,6 +1280,7 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `mirror-rectangular`
 - [ ] `mirror-round`
 - [ ] `monitor`
+- [ ] `monitor-activity`
 - [ ] `monitor-check`
 - [ ] `monitor-cloud`
 - [ ] `monitor-cog`
@@ -1091,6 +1288,7 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `monitor-down`
 - [ ] `monitor-off`
 - [ ] `monitor-pause`
+- [ ] `monitor-pc`
 - [ ] `monitor-play`
 - [ ] `monitor-smartphone`
 - [ ] `monitor-speaker`
@@ -1100,8 +1298,10 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `moon-star`
 - [ ] `mop`
 - [ ] `mop-sparkles`
+- [ ] `moped`
 - [ ] `mosque`
 - [ ] `motorbike`
+- [ ] `mound-shovel`
 - [ ] `mountain`
 - [ ] `mountain-snow`
 - [ ] `mouse`
@@ -1113,6 +1313,8 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `mouse-pointer-ban`
 - [ ] `mouse-pointer-click`
 - [ ] `mouse-right`
+- [ ] `mouth`
+- [ ] `mouth-off`
 - [ ] `move`
 - [ ] `move-3d`
 - [ ] `move-diagonal`
@@ -1127,44 +1329,49 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `move-up-left`
 - [ ] `move-up-right`
 - [ ] `move-vertical`
-- [ ] `music`
-- [ ] `music-2`
-- [ ] `music-3`
-- [ ] `music-4`
 - [ ] `navigation`
 - [ ] `navigation-2`
 - [ ] `navigation-2-off`
 - [ ] `navigation-off`
+- [ ] `nepali-rupee`
 - [ ] `network`
 - [ ] `newspaper`
 - [ ] `nfc`
+- [ ] `nigerian-naira`
 - [ ] `non-binary`
 - [ ] `notebook`
+- [ ] `notebook-dot`
 - [ ] `notebook-pen`
 - [ ] `notebook-tabs`
 - [ ] `notebook-text`
 - [ ] `notepad-text`
 - [ ] `notepad-text-dashed`
+- [ ] `numbers`
 - [ ] `nut`
 - [ ] `nut-off`
 - [ ] `octagon`
-- [ ] `octagon-alert`
+- [ ] `octagon-exclamation-point`
 - [ ] `octagon-minus`
 - [ ] `octagon-pause`
 - [ ] `octagon-x`
 - [ ] `omega`
+- [ ] `opacity`
 - [ ] `option`
 - [ ] `orbit`
 - [ ] `origami`
 - [ ] `package`
 - [ ] `package-2`
+- [ ] `package-arrow-bend-up-left`
 - [ ] `package-check`
 - [ ] `package-minus`
 - [ ] `package-open`
+- [ ] `package-pen`
 - [ ] `package-plus`
+- [ ] `package-question-mark`
 - [ ] `package-search`
 - [ ] `package-x`
 - [ ] `paint-bucket`
+- [ ] `paint-gun`
 - [ ] `paint-roller`
 - [ ] `paintbrush`
 - [ ] `paintbrush-vertical`
@@ -1194,6 +1401,7 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `paperclip`
 - [ ] `parasol`
 - [ ] `parentheses`
+- [ ] `park`
 - [ ] `parking-meter`
 - [ ] `party-popper`
 - [ ] `paw-print`
@@ -1209,6 +1417,7 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `pencil-sparkles`
 - [ ] `pentagon`
 - [ ] `percent`
+- [ ] `perfume-bottle`
 - [ ] `person-standing`
 - [ ] `phi`
 - [ ] `philippine-peso`
@@ -1216,6 +1425,7 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `phone-call`
 - [ ] `phone-forwarded`
 - [ ] `phone-incoming`
+- [ ] `phone-log`
 - [ ] `phone-missed`
 - [ ] `phone-off`
 - [ ] `phone-outgoing`
@@ -1237,6 +1447,7 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `plane`
 - [ ] `plane-landing`
 - [ ] `plane-takeoff`
+- [ ] `plant-pot`
 - [ ] `play-off`
 - [ ] `playing-card`
 - [ ] `playing-cards`
@@ -1255,6 +1466,7 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `power-off`
 - [ ] `presentation`
 - [ ] `printer`
+- [ ] `printer-3d`
 - [ ] `printer-check`
 - [ ] `printer-x`
 - [ ] `projector`
@@ -1262,6 +1474,7 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `puzzle`
 - [ ] `pyramid`
 - [ ] `qr-code`
+- [ ] `question-mark`
 - [ ] `quote`
 - [ ] `rabbit`
 - [ ] `radar`
@@ -1289,6 +1502,7 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `rectangle-ellipsis`
 - [ ] `rectangle-goggles`
 - [ ] `rectangle-horizontal`
+- [ ] `rectangle-landscape-play`
 - [ ] `rectangle-vertical`
 - [ ] `recycle`
 - [ ] `redo`
@@ -1319,15 +1533,18 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `rotate-ccw-clock`
 - [ ] `rotate-ccw-key`
 - [ ] `rotate-ccw-square`
+- [ ] `rotate-cw-clock`
 - [ ] `rotate-cw-fading-clock`
 - [ ] `rotate-cw-square`
 - [ ] `route`
+- [ ] `route-arrow-right`
 - [ ] `route-off`
 - [ ] `router`
 - [ ] `rows-2`
 - [ ] `rows-3`
 - [ ] `rows-4`
 - [ ] `rss`
+- [ ] `rugby-ball`
 - [ ] `ruler`
 - [ ] `ruler-dimension-line`
 - [ ] `russian-ruble`
@@ -1360,13 +1577,15 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `scissors`
 - [ ] `scissors-line-dashed`
 - [ ] `scooter`
+- [ ] `scratch-blocks`
 - [ ] `screen-share`
 - [ ] `screen-share-off`
+- [ ] `screw`
 - [ ] `scroll`
 - [ ] `scroll-text`
-- [ ] `search-alert`
 - [ ] `search-check`
 - [ ] `search-code`
+- [ ] `search-exclamation-point`
 - [ ] `search-slash`
 - [ ] `search-x`
 - [ ] `section`
@@ -1378,6 +1597,7 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `server`
 - [ ] `server-cog`
 - [ ] `server-crash`
+- [ ] `server-nas`
 - [ ] `server-off`
 - [ ] `server-plus`
 - [ ] `settings`
@@ -1388,13 +1608,14 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `sheet`
 - [ ] `shelving-unit`
 - [ ] `shield`
-- [ ] `shield-alert`
 - [ ] `shield-ban`
 - [ ] `shield-check`
 - [ ] `shield-cog`
 - [ ] `shield-cog-corner`
 - [ ] `shield-ellipsis`
+- [ ] `shield-exclamation-point`
 - [ ] `shield-half`
+- [ ] `shield-house`
 - [ ] `shield-keyhole`
 - [ ] `shield-lock`
 - [ ] `shield-minus`
@@ -1409,10 +1630,13 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `shopping-bag`
 - [ ] `shopping-basket`
 - [ ] `shopping-cart`
+- [ ] `shopping-cart-minus`
+- [ ] `shopping-cart-plus`
 - [ ] `shovel`
 - [ ] `shower-head`
 - [ ] `shredder`
 - [ ] `shrimp`
+- [ ] `shrimp-off`
 - [ ] `shrink`
 - [ ] `shrub`
 - [ ] `shuffle`
@@ -1426,6 +1650,8 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `signpost`
 - [ ] `signpost-big`
 - [ ] `siren`
+- [ ] `siren-off`
+- [ ] `sixteenth-notes`
 - [ ] `skip-back`
 - [ ] `skip-forward`
 - [ ] `skull`
@@ -1435,6 +1661,7 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `smartphone`
 - [ ] `smartphone-charging`
 - [ ] `smartphone-nfc`
+- [ ] `smartphone-user-round`
 - [ ] `snail`
 - [ ] `snowflake`
 - [ ] `soap-dispenser-droplet`
@@ -1459,23 +1686,36 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `square`
 - [ ] `square-activity`
 - [ ] `square-arrow-down`
+- [ ] `square-arrow-down-enter`
+- [ ] `square-arrow-down-exit`
 - [ ] `square-arrow-down-left`
+- [ ] `square-arrow-down-left-enter`
+- [ ] `square-arrow-down-left-exit`
 - [ ] `square-arrow-down-right`
+- [ ] `square-arrow-down-right-enter`
+- [ ] `square-arrow-down-right-exit`
 - [ ] `square-arrow-left`
-- [ ] `square-arrow-out-down-left`
-- [ ] `square-arrow-out-down-right`
-- [ ] `square-arrow-out-up-left`
-- [ ] `square-arrow-out-up-right`
+- [ ] `square-arrow-left-enter`
+- [ ] `square-arrow-left-exit`
 - [ ] `square-arrow-right`
 - [ ] `square-arrow-right-enter`
 - [ ] `square-arrow-right-exit`
 - [ ] `square-arrow-up`
+- [ ] `square-arrow-up-enter`
+- [ ] `square-arrow-up-exit`
 - [ ] `square-arrow-up-left`
+- [ ] `square-arrow-up-left-enter`
+- [ ] `square-arrow-up-left-exit`
 - [ ] `square-arrow-up-right`
+- [ ] `square-arrow-up-right-enter`
+- [ ] `square-arrow-up-right-exit`
 - [ ] `square-asterisk`
+- [ ] `square-axis-dashed-horizontal`
+- [ ] `square-axis-dashed-vertical`
+- [ ] `square-axis-horizontal`
+- [ ] `square-axis-vertical`
+- [ ] `square-bookmark`
 - [ ] `square-bottom-dashed-scissors`
-- [ ] `square-centerline-dashed-horizontal`
-- [ ] `square-centerline-dashed-vertical`
 - [ ] `square-chart-gantt`
 - [ ] `square-check`
 - [ ] `square-check-big`
@@ -1483,28 +1723,69 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `square-chevron-left`
 - [ ] `square-chevron-right`
 - [ ] `square-chevron-up`
+- [ ] `square-chevrons-down`
+- [ ] `square-chevrons-left`
+- [ ] `square-chevrons-right`
+- [ ] `square-chevrons-up`
 - [ ] `square-code`
 - [ ] `square-dashed`
 - [ ] `square-dashed-bottom`
 - [ ] `square-dashed-bottom-code`
 - [ ] `square-dashed-kanban`
 - [ ] `square-dashed-mouse-pointer`
+- [ ] `square-dashed-plus`
+- [ ] `square-dashed-search`
 - [ ] `square-dashed-text`
 - [ ] `square-dashed-top-solid`
+- [ ] `square-dashed-x`
+- [ ] `square-dashed-x-corner`
 - [ ] `square-dimensions`
 - [ ] `square-divide`
 - [ ] `square-dot`
 - [ ] `square-equal`
+- [ ] `square-exclamation-point`
 - [ ] `square-function`
 - [ ] `square-kanban`
+- [ ] `square-kanban-plus`
+- [ ] `square-letter-a`
+- [ ] `square-letter-b`
+- [ ] `square-letter-c`
+- [ ] `square-letter-d`
+- [ ] `square-letter-e`
+- [ ] `square-letter-f`
+- [ ] `square-letter-g`
+- [ ] `square-letter-h`
+- [ ] `square-letter-i`
+- [ ] `square-letter-j`
+- [ ] `square-letter-k`
+- [ ] `square-letter-l`
+- [ ] `square-letter-m`
+- [ ] `square-letter-n`
+- [ ] `square-letter-o`
+- [ ] `square-letter-p`
+- [ ] `square-letter-p-off`
+- [ ] `square-letter-q`
+- [ ] `square-letter-r`
+- [ ] `square-letter-s`
+- [ ] `square-letter-t`
+- [ ] `square-letter-u`
+- [ ] `square-letter-v`
+- [ ] `square-letter-w`
+- [ ] `square-letter-x`
+- [ ] `square-letter-y`
+- [ ] `square-letter-z`
 - [ ] `square-library`
-- [ ] `square-m`
 - [ ] `square-menu`
 - [ ] `square-minus`
 - [ ] `square-mouse-pointer`
 - [ ] `square-off`
-- [ ] `square-parking`
-- [ ] `square-parking-off`
+- [ ] `square-padding`
+- [ ] `square-padding-bottom`
+- [ ] `square-padding-horizontal`
+- [ ] `square-padding-left`
+- [ ] `square-padding-right`
+- [ ] `square-padding-top`
+- [ ] `square-padding-vertical`
 - [ ] `square-pause`
 - [ ] `square-pen`
 - [ ] `square-percent`
@@ -1512,12 +1793,14 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `square-pilcrow`
 - [ ] `square-play`
 - [ ] `square-plus`
+- [ ] `square-plus-corner`
 - [ ] `square-power`
 - [ ] `square-radical`
 - [ ] `square-round-corner`
 - [ ] `square-scissors`
 - [ ] `square-sigma`
 - [ ] `square-slash`
+- [ ] `square-sparkles`
 - [ ] `square-split-horizontal`
 - [ ] `square-split-vertical`
 - [ ] `square-square`
@@ -1559,6 +1842,13 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `stretch-horizontal`
 - [ ] `stretch-vertical`
 - [ ] `strikethrough`
+- [ ] `stroke-line-cap-butt`
+- [ ] `stroke-line-cap-round`
+- [ ] `stroke-line-cap-square`
+- [ ] `stroke-line-join-bevel`
+- [ ] `stroke-line-join-miter`
+- [ ] `stroke-line-join-round`
+- [ ] `stroke-width`
 - [ ] `subscript`
 - [ ] `summary`
 - [ ] `sun-dim`
@@ -1605,10 +1895,14 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `text-align-center`
 - [ ] `text-align-end`
 - [ ] `text-align-justify`
+- [ ] `text-align-justify-center`
+- [ ] `text-align-justify-end`
+- [ ] `text-align-justify-start`
 - [ ] `text-align-start`
 - [ ] `text-cursor`
 - [ ] `text-cursor-input`
 - [ ] `text-initial`
+- [ ] `text-pen`
 - [ ] `text-quote`
 - [ ] `text-search`
 - [ ] `text-wrap`
@@ -1618,6 +1912,7 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `thermometer-sun`
 - [ ] `thumbs-down`
 - [ ] `thumbs-up`
+- [ ] `tic-tac-toe`
 - [ ] `ticket`
 - [ ] `ticket-check`
 - [ ] `ticket-minus`
@@ -1634,8 +1929,11 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `toggle-left`
 - [ ] `toggle-right`
 - [ ] `toilet`
+- [ ] `tombstone`
 - [ ] `tool-case`
 - [ ] `toolbox`
+- [ ] `toothbrush`
+- [ ] `toothbrush-sparkles`
 - [ ] `tornado`
 - [ ] `torus`
 - [ ] `touchpad`
@@ -1651,6 +1949,7 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `train-track`
 - [ ] `tram-front`
 - [ ] `transgender`
+- [ ] `trash-off`
 - [ ] `tree-deciduous`
 - [ ] `tree-palm`
 - [ ] `tree-pine`
@@ -1659,12 +1958,13 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `trending-up`
 - [ ] `trending-up-down`
 - [ ] `triangle`
-- [ ] `triangle-alert`
 - [ ] `triangle-dashed`
+- [ ] `triangle-exclamation-point`
 - [ ] `triangle-right`
 - [ ] `trophy`
 - [ ] `truck`
 - [ ] `truck-electric`
+- [ ] `tube-lotion`
 - [ ] `turkish-lira`
 - [ ] `turntable`
 - [ ] `turtle`
@@ -1678,8 +1978,6 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `underline`
 - [ ] `undo`
 - [ ] `undo-dot`
-- [ ] `unfold-horizontal`
-- [ ] `unfold-vertical`
 - [ ] `ungroup`
 - [ ] `university`
 - [ ] `unlink`
@@ -1691,6 +1989,8 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `user`
 - [ ] `user-check`
 - [ ] `user-cog`
+- [ ] `user-exclamation-point`
+- [ ] `user-group`
 - [ ] `user-key`
 - [ ] `user-lock`
 - [ ] `user-minus`
@@ -1699,19 +1999,26 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `user-round`
 - [ ] `user-round-arrow-left`
 - [ ] `user-round-check`
+- [ ] `user-round-clock`
 - [ ] `user-round-cog`
+- [ ] `user-round-exclamation-point`
+- [ ] `user-round-group`
 - [ ] `user-round-key`
 - [ ] `user-round-minus`
 - [ ] `user-round-pen`
 - [ ] `user-round-plus`
 - [ ] `user-round-search`
+- [ ] `user-round-shield`
+- [ ] `user-round-star`
 - [ ] `user-round-x`
 - [ ] `user-search`
 - [ ] `user-shield`
 - [ ] `user-star`
 - [ ] `user-x`
 - [ ] `users`
+- [ ] `users-collaboration`
 - [ ] `users-round`
+- [ ] `users-round-collaboration`
 - [ ] `utensils`
 - [ ] `utensils-crossed`
 - [ ] `utility-pole`
@@ -1729,6 +2036,8 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `video-off`
 - [ ] `videotape`
 - [ ] `view`
+- [ ] `virus`
+- [ ] `virus-off`
 - [ ] `voicemail`
 - [ ] `volleyball`
 - [ ] `volume`
@@ -1744,6 +2053,7 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `wand`
 - [ ] `wand-sparkles`
 - [ ] `warehouse`
+- [ ] `warehouse-waves`
 - [ ] `washing-machine`
 - [ ] `watch`
 - [ ] `waves-arrow-down`
@@ -1760,10 +2070,12 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `weight-tilde`
 - [ ] `wheat`
 - [ ] `wheat-off`
+- [ ] `whistle`
 - [ ] `whole-word`
 - [ ] `wifi`
 - [ ] `wifi-cog`
 - [ ] `wifi-high`
+- [ ] `wifi-lock`
 - [ ] `wifi-low`
 - [ ] `wifi-off`
 - [ ] `wifi-pen`
@@ -1771,6 +2083,7 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `wifi-zero`
 - [ ] `wind`
 - [ ] `wind-arrow-down`
+- [ ] `wind-arrow-up`
 - [ ] `wine`
 - [ ] `wine-off`
 - [ ] `workflow`
@@ -1796,17 +2109,40 @@ Generated on 2026-09-05T05:20:19.002454Z UTC.
 - [ ] `zoom-in`
 - [ ] `zoom-out`
 
-## ➖ Potentially Removed Icons (10)
+## ➖ Potentially Removed Icons (33)
+- [ ] `album`
 - [ ] `align-center`
 - [ ] `align-justify`
 - [ ] `align-left`
 - [ ] `align-right`
 - [ ] `angry`
 - [ ] `annoyed`
+- [ ] `archive-restore`
+- [ ] `badge-alert`
+- [ ] `battery-warning`
+- [ ] `bold`
+- [ ] `book-alert`
+- [ ] `book-marked`
+- [ ] `building-2`
 - [ ] `chromium`
+- [ ] `circle-alert`
+- [ ] `circle-arrow-out-down-left`
+- [ ] `circle-arrow-out-down-right`
+- [ ] `circle-arrow-out-up-left`
+- [ ] `circle-arrow-out-up-right`
+- [ ] `circle-parking`
+- [ ] `circle-parking-off`
+- [ ] `clock-alert`
+- [ ] `cloud-alert`
+- [ ] `copyright`
 - [ ] `crab`
+- [ ] `flip-horizontal-2`
+- [ ] `flip-vertical-2`
+- [ ] `fold-horizontal`
+- [ ] `fold-vertical`
 - [ ] `github`
 - [ ] `shark`
+- [ ] `trash-2`
 
 ## 🎨 Custom Icons (6)
 - [x] `victory-points`

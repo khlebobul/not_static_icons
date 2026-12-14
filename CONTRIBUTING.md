@@ -106,7 +106,7 @@ make check-icons LUCIDE_REPO_PATH=/absolute/path/to/lucide
 ```dart
 // lib/src/icons/heart_icon.dart
 import 'dart:math';
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import '../core/animated_svg_icon_base.dart';
 
 class HeartIcon extends AnimatedSVGIcon {

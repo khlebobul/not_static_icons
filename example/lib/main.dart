@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:not_static_icons/not_static_icons.dart';
 
 void main() {

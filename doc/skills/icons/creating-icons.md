@@ -41,7 +41,7 @@ Create `lib/src/icons/<lucide_name>_icon.dart` for Lucide, or `lib/src/custom_ic
 Minimum shape:
 
 ```dart
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import '../core/animated_svg_icon_base.dart';
 
 class ExampleIcon extends AnimatedSVGIcon {
