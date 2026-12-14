@@ -1,5 +1,5 @@
 import 'dart:math' as math;
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import '../core/animated_svg_icon_base.dart';
 
 /// Animated CCTV Off Icon - camera body flickers like signal loss; slash always static

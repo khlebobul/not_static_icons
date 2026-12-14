@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import '../core/animated_svg_icon_base.dart';
 
 /// Animated Bean Off Icon - bean geometry with growing slash from left-top to right-bottom

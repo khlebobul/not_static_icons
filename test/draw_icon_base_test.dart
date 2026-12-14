@@ -1,11 +1,39 @@
 import 'dart:typed_data';
 import 'dart:ui' as ui;
 
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:not_static_icons/not_static_icons.dart';
 
 void main() {
+  testWidgets('icon uses the nearest IconTheme and respects explicit colors',
+      (tester) async {
+    const themeColor = Color(0xFF123456);
+    const explicitColor = Color(0xFF654321);
+    const icons = [SearchIcon(), SearchIcon(color: explicitColor)];
+    await tester.pumpWidget(IconTheme(
+      data: const IconThemeData(color: themeColor),
+      child: const Column(children: icons),
+    ));
+
+    for (final (index, color) in [themeColor, explicitColor].indexed) {
+      final painter = tester
+          .widget<CustomPaint>(find.descendant(
+            of: find.byWidget(icons[index]),
+            matching: find.byType(CustomPaint),
+          ))
+          .painter!;
+      expect(
+        painter.shouldRepaint(icons[index].createPainter(
+          color: color,
+          animationValue: 0,
+          strokeWidth: icons[index].strokeWidth,
+        )),
+        isFalse,
+      );
+    }
+  });
+
   test('water stays inside glass', () async {
     final water = await _render(const GlassWaterIcon(), .25);
     expect(_alphaAt(water, 38, 25), 0);
@@ -154,7 +182,7 @@ Future<Uint8List> _render(AnimatedSVGIcon icon, double value) async {
   final recorder = ui.PictureRecorder();
   icon
       .createPainter(
-        color: Colors.black,
+        color: const Color(0xFF000000),
         animationValue: value,
         strokeWidth: 2,
       )

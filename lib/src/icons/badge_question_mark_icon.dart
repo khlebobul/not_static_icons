@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import '../core/badge_base_icon.dart';
 
 /// Animated Badge Question Mark Icon - Outline rotates around the question mark symbol

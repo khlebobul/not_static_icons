@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import 'dart:math' as math;
 import '../core/animated_svg_icon_base.dart';
 
@@ -6,7 +6,7 @@ class AsteriskIcon extends AnimatedSVGIcon {
   const AsteriskIcon({
     super.key,
     super.size = 40,
-    super.color = Colors.black,
+    super.color = const Color(0xFF000000),
     super.animationDuration = const Duration(milliseconds: 1000),
     super.strokeWidth = 1.3,
     super.reverseOnExit = false,

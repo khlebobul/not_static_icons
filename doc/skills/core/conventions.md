@@ -19,7 +19,7 @@ Follow nearby icons for acronym/number capitalization. Public widget names are A
 - Extend `AnimatedSVGIcon`; reuse `BadgeBaseIcon` only for badge variants sharing its exact outline animation.
 - Keep one icon implementation per file.
 - Accept the base constructor surface used by nearby icons: key, size, color, hover color, duration, stroke width, interaction flags, `onTap`, `interactive`, and controller.
-- Default color should remain nullable so `IconTheme` works. Do not add `Colors.black` to new icons.
+- Use `package:flutter/widgets.dart` for icon implementations. Keep the default color nullable so `IconTheme` works.
 - Draw from source SVG geometry. Do not approximate recognizable paths when exact coordinates are available.
 - Keep idle frame complete. Animation may transform parts, but must return cleanly to source geometry.
 - Scale geometry; avoid pixel constants tied to size 40.

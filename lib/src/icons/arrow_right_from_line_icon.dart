@@ -1,11 +1,11 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import '../core/animated_svg_icon_base.dart';
 
 class ArrowRightFromLineIcon extends AnimatedSVGIcon {
   const ArrowRightFromLineIcon({
     super.key,
     super.size = 40,
-    super.color = Colors.black,
+    super.color = const Color(0xFF000000),
     super.animationDuration = const Duration(milliseconds: 1500),
     super.strokeWidth = 2.0,
     super.reverseOnExit = false,
