@@ -1,3 +1,16 @@
+## 0.56.0
+
+#### New icons
+
+* Added 62 animated Lucide icons from `half-note` through `houses`, including hand gestures, hard drives, numbered headings, hearts, and houses.
+* Added 37 more animated Lucide icons, including window controls, sports equipment, grid lines, and house variants.
+* Exported all 99 icons and added them to the searchable demo.
+
+#### Maintenance
+
+* Removed 841 unused SVG references from the demo assets.
+* Updated the Lucide coverage checklist and added animation tests for all 99 new icons.
+
 ## 0.55.0
 
 #### New icons
