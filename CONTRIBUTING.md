@@ -29,7 +29,7 @@ not_static_icons/
     │   ├── widgets/               # Demo-specific widgets
     │   ├── data/                  # Demo data and icon registry
     │   └── templates/             # Icon development templates
-    ├── assets/                    # Demo assets (SVG files, etc.)
+    ├── assets/                    # Demo fonts
     └── pubspec.yaml               # Uses not_static_icons as dependency
 ```
 
@@ -152,12 +152,11 @@ export 'icons/heart_icon.dart';
 
 ### Step 3: Add to Demo App
 
-1. **Register Icon**: Add to `not_static_icons_app/lib/data/icons_data.dart`:
-   ```dart
-   IconData(name: 'heart', widget: HeartIcon(size: 40)),
-   ```
+Register the icon in `not_static_icons_app/lib/data/icons_data.dart`. Keep the source SVG outside the repository.
 
-2. **Add SVG Reference**: Place the original SVG in `not_static_icons_app/assets/lucide_icons/heart.svg` (for reference)
+```dart
+IconData(name: 'heart', widget: HeartIcon(size: 40)),
+```
 
 ### Step 4: Test Your Icon
 

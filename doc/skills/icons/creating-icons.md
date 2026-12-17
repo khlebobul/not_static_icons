@@ -103,7 +103,7 @@ Custom:
 export 'custom_icons/example_icon.dart';
 ```
 
-Also add its demo registry entry in the custom section. Reference SVGs under `not_static_icons_app/assets/lucide_icons/` and `assets/custom_icons/` are source aids, not runtime package assets; add one only when maintaining that mirror.
+Also add its demo registry entry in the custom section. Keep reference SVGs outside the repository.
 
 ## 5. Validate
 
