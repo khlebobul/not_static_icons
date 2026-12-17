@@ -1,11 +1,10 @@
 # Lucide Icons Checklist
-Generated on 2026-12-14T05:29:09.201288Z UTC.
+Generated on 2026-12-16T08:57:10.632292Z UTC.
 
-## ✅ Existing Icons (957)
+## ✅ Existing Icons (1054)
 - [x] `a-arrow-down`
 - [x] `a-arrow-up`
 - [x] `a-large-small`
-- [x] `accessibility`
 - [x] `activity`
 - [x] `ad`
 - [x] `air-vent`
@@ -49,7 +48,12 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [x] `aperture`
 - [x] `app-window`
 - [x] `app-window-mac`
+- [x] `app-window-mac-minus`
+- [x] `app-window-mac-plus`
+- [x] `app-window-mac-x`
+- [x] `app-window-minus`
 - [x] `app-window-plus`
+- [x] `app-window-x`
 - [x] `apple`
 - [x] `archive`
 - [x] `archive-arrow-down`
@@ -144,6 +148,7 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [x] `badge-turkish-lira`
 - [x] `badge-x`
 - [x] `baggage-claim`
+- [x] `balcony`
 - [x] `ball-wave`
 - [x] `balloon`
 - [x] `ban`
@@ -157,7 +162,9 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [x] `banknote-x`
 - [x] `barcode`
 - [x] `barrel`
+- [x] `baseball`
 - [x] `baseline`
+- [x] `basketball`
 - [x] `bath`
 - [x] `battery`
 - [x] `battery-charging`
@@ -166,6 +173,7 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [x] `battery-low`
 - [x] `battery-medium`
 - [x] `battery-plus`
+- [x] `beach-ball`
 - [x] `beaker`
 - [x] `bean`
 - [x] `bean-off`
@@ -190,7 +198,7 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [x] `between-vertical-end`
 - [x] `between-vertical-start`
 - [x] `biceps-flexed`
-- [x] `bike`
+- [x] `big-wave`
 - [x] `binary`
 - [x] `binoculars`
 - [x] `biohazard`
@@ -251,11 +259,15 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [x] `bot-x`
 - [x] `bottle-wine`
 - [x] `bow-arrow`
+- [x] `bowl-chopsticks`
+- [x] `bowling`
 - [x] `box`
 - [x] `box-dashed`
 - [x] `boxes`
 - [x] `boxes-linked`
+- [x] `boxing-glove`
 - [x] `braces`
+- [x] `braces-sigma`
 - [x] `brackets`
 - [x] `brain`
 - [x] `brain-circuit`
@@ -280,6 +292,8 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [x] `bug`
 - [x] `bug-off`
 - [x] `bug-play`
+- [x] `bug-stop`
+- [x] `bug-x`
 - [x] `building`
 - [x] `building-complex`
 - [x] `building-complex-plus`
@@ -311,11 +325,14 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [x] `calendar-plus`
 - [x] `calendar-plus-2`
 - [x] `calendar-range`
+- [x] `calendar-rss`
 - [x] `calendar-search`
 - [x] `calendar-sync`
 - [x] `calendar-x`
 - [x] `calendar-x-2`
 - [x] `calendars`
+- [x] `camcorder`
+- [x] `camcorder-off`
 - [x] `camera`
 - [x] `camera-off`
 - [x] `can`
@@ -401,6 +418,7 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [x] `chevron-up`
 - [x] `chevrons-down`
 - [x] `chevrons-down-up`
+- [x] `chevrons-down-up-offset`
 - [x] `chevrons-from-axis-dashed-horizontal`
 - [x] `chevrons-from-axis-dashed-vertical`
 - [x] `chevrons-from-axis-horizontal`
@@ -410,6 +428,7 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [x] `chevrons-left-right-ellipsis`
 - [x] `chevrons-right`
 - [x] `chevrons-right-left`
+- [x] `chevrons-right-left-offset`
 - [x] `chevrons-to-axis-dashed-horizontal`
 - [x] `chevrons-to-axis-dashed-vertical`
 - [x] `chevrons-to-axis-horizontal`
@@ -483,6 +502,7 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [x] `circle-letter-x`
 - [x] `circle-letter-y`
 - [x] `circle-letter-z`
+- [x] `circle-list`
 - [x] `circle-minus`
 - [x] `circle-off`
 - [x] `circle-pause`
@@ -572,6 +592,8 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [x] `cog`
 - [x] `coins`
 - [x] `columns-2`
+- [x] `columns-2-plus-left`
+- [x] `columns-2-plus-right`
 - [x] `columns-3`
 - [x] `columns-3-cog`
 - [x] `columns-4`
@@ -659,6 +681,7 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [x] `disc-2`
 - [x] `disc-3`
 - [x] `disc-album`
+- [x] `display-port`
 - [x] `divide`
 - [x] `dna`
 - [x] `dna-off`
@@ -699,6 +722,7 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [x] `eighth-note`
 - [x] `eighth-notes`
 - [x] `eject`
+- [x] `elevator`
 - [x] `ellipse`
 - [x] `ellipsis`
 - [x] `ellipsis-vertical`
@@ -781,6 +805,7 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [x] `file-symlink`
 - [x] `file-terminal`
 - [x] `file-text`
+- [x] `file-text-sparkles`
 - [x] `file-type`
 - [x] `file-type-corner`
 - [x] `file-up`
@@ -848,6 +873,8 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [x] `folder-users`
 - [x] `folder-x`
 - [x] `folders`
+- [x] `football`
+- [x] `football-helmet`
 - [x] `footprints`
 - [x] `forklift`
 - [x] `form`
@@ -899,12 +926,14 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [x] `globe`
 - [x] `globe-ban`
 - [x] `globe-check`
+- [x] `globe-clock`
 - [x] `globe-code`
 - [x] `globe-lock`
 - [x] `globe-off`
 - [x] `globe-plus`
 - [x] `globe-x`
 - [x] `goal`
+- [x] `golf-ball`
 - [x] `gpu`
 - [x] `graduation-cap`
 - [x] `grape`
@@ -919,6 +948,9 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [x] `grid-3x2`
 - [x] `grid-3x3`
 - [x] `grid-3x3-off`
+- [x] `grid-lines`
+- [x] `grid-lines-horizontal`
+- [x] `grid-lines-vertical`
 - [x] `grip`
 - [x] `grip-horizontal`
 - [x] `grip-vertical`
@@ -926,9 +958,74 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [x] `group`
 - [x] `guitar`
 - [x] `guitar-electric`
+- [x] `half-note`
+- [x] `ham`
+- [x] `hamburger`
+- [x] `hammer`
+- [x] `hand`
+- [x] `hand-coins`
+- [x] `hand-fist`
+- [x] `hand-grab`
+- [x] `hand-heart`
+- [x] `hand-helping`
+- [x] `hand-metal`
+- [x] `hand-platter`
+- [x] `hand-truck`
+- [x] `handbag`
+- [x] `handle-bottom-right`
+- [x] `hands-folded`
+- [x] `handshake`
+- [x] `hard-drive`
+- [x] `hard-drive-download`
+- [x] `hard-drive-upload`
+- [x] `hard-hat`
 - [x] `hash`
+- [x] `hat-glasses`
+- [x] `haze`
+- [x] `hd`
+- [x] `hdmi-port`
+- [x] `heading-1`
+- [x] `heading-2`
+- [x] `heading-3`
+- [x] `heading-4`
+- [x] `heading-5`
+- [x] `heading-6`
+- [x] `headphone-off`
+- [x] `headphones`
+- [x] `headset`
 - [x] `heart`
+- [x] `heart-crack`
+- [x] `heart-handshake`
+- [x] `heart-minus`
+- [x] `heart-off`
+- [x] `heart-plus`
+- [x] `heart-pulse`
+- [x] `heart-x`
+- [x] `heater`
+- [x] `helicopter`
+- [x] `hexagon`
+- [x] `highlighter`
+- [x] `hiking-stick`
+- [x] `hockey-stick`
+- [x] `hole`
+- [x] `hop`
+- [x] `hop-off`
+- [x] `hospital`
+- [x] `hot-air-balloon`
+- [x] `hotel`
+- [x] `hourglass`
+- [x] `hourglass-cog`
 - [x] `house`
+- [x] `house-arrow-left`
+- [x] `house-arrow-right`
+- [x] `house-cog`
+- [x] `house-crack-ground`
+- [x] `house-heart`
+- [x] `house-plug`
+- [x] `house-plus`
+- [x] `house-plus-center`
+- [x] `house-wifi`
+- [x] `houses`
 - [x] `keyboard`
 - [x] `layers`
 - [x] `map`
@@ -960,79 +1057,20 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [x] `venus`
 - [x] `x`
 
-## ➕ New Icons to Add (1147)
-- [ ] `half-note`
-- [ ] `ham`
-- [ ] `hamburger`
-- [ ] `hammer`
-- [ ] `hand`
-- [ ] `hand-coins`
-- [ ] `hand-fist`
-- [ ] `hand-grab`
-- [ ] `hand-heart`
-- [ ] `hand-helping`
-- [ ] `hand-metal`
-- [ ] `hand-platter`
-- [ ] `hand-truck`
-- [ ] `handbag`
-- [ ] `handle-bottom-right`
-- [ ] `handshake`
-- [ ] `hard-drive`
-- [ ] `hard-drive-download`
-- [ ] `hard-drive-upload`
-- [ ] `hard-hat`
-- [ ] `hat-glasses`
-- [ ] `haze`
-- [ ] `hd`
-- [ ] `hdmi-port`
-- [ ] `heading-1`
-- [ ] `heading-2`
-- [ ] `heading-3`
-- [ ] `heading-4`
-- [ ] `heading-5`
-- [ ] `heading-6`
-- [ ] `headphone-off`
-- [ ] `headphones`
-- [ ] `headset`
-- [ ] `heart-crack`
-- [ ] `heart-handshake`
-- [ ] `heart-minus`
-- [ ] `heart-off`
-- [ ] `heart-plus`
-- [ ] `heart-pulse`
-- [ ] `heart-x`
-- [ ] `heater`
-- [ ] `helicopter`
-- [ ] `hexagon`
-- [ ] `highlighter`
-- [ ] `hiking-stick`
-- [ ] `hockey-stick`
-- [ ] `hole`
-- [ ] `hop`
-- [ ] `hop-off`
-- [ ] `hospital`
-- [ ] `hot-air-balloon`
-- [ ] `hotel`
-- [ ] `hourglass`
-- [ ] `hourglass-cog`
-- [ ] `house-arrow-left`
-- [ ] `house-arrow-right`
-- [ ] `house-cog`
-- [ ] `house-heart`
-- [ ] `house-plug`
-- [ ] `house-plus`
-- [ ] `house-wifi`
-- [ ] `houses`
+## ➕ New Icons to Add (1130)
 - [ ] `ice-cream-bowl`
 - [ ] `ice-cream-cone`
+- [ ] `ice-skate`
 - [ ] `id-card`
 - [ ] `id-card-lanyard`
 - [ ] `image`
 - [ ] `image-down`
+- [ ] `image-exclamation-point`
 - [ ] `image-minus`
 - [ ] `image-off`
 - [ ] `image-play`
 - [ ] `image-plus`
+- [ ] `image-sparkles`
 - [ ] `image-up`
 - [ ] `image-upscale`
 - [ ] `images`
@@ -1140,8 +1178,12 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [ ] `line-squiggle`
 - [ ] `line-style`
 - [ ] `link`
-- [ ] `link-2`
-- [ ] `link-2-off`
+- [ ] `link-broken`
+- [ ] `link-horizontal`
+- [ ] `link-horizontal-broken`
+- [ ] `link-horizontal-off`
+- [ ] `link-interlocked`
+- [ ] `link-off`
 - [ ] `list`
 - [ ] `list-check`
 - [ ] `list-checks`
@@ -1166,6 +1208,7 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [ ] `list-tree`
 - [ ] `list-video`
 - [ ] `list-x`
+- [ ] `list-x-corner`
 - [ ] `loader`
 - [ ] `loader-circle`
 - [ ] `loader-pinwheel`
@@ -1194,6 +1237,7 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [ ] `mail-plus`
 - [ ] `mail-question-mark`
 - [ ] `mail-search`
+- [ ] `mail-send`
 - [ ] `mail-x`
 - [ ] `mailbox`
 - [ ] `mails`
@@ -1330,9 +1374,9 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [ ] `move-up-right`
 - [ ] `move-vertical`
 - [ ] `navigation`
-- [ ] `navigation-2`
-- [ ] `navigation-2-off`
 - [ ] `navigation-off`
+- [ ] `navigation-vertical`
+- [ ] `navigation-vertical-off`
 - [ ] `nepali-rupee`
 - [ ] `network`
 - [ ] `newspaper`
@@ -1418,7 +1462,20 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [ ] `pentagon`
 - [ ] `percent`
 - [ ] `perfume-bottle`
-- [ ] `person-standing`
+- [ ] `person`
+- [ ] `person-arms-spread`
+- [ ] `person-cycling`
+- [ ] `person-ellipse`
+- [ ] `person-height`
+- [ ] `person-running`
+- [ ] `person-sitting`
+- [ ] `person-swimming`
+- [ ] `person-walking`
+- [ ] `person-walking-cane`
+- [ ] `person-walking-stick`
+- [ ] `person-wheelchair`
+- [ ] `person-wheelchair-mobility`
+- [ ] `persons-holding-hands`
 - [ ] `phi`
 - [ ] `philippine-peso`
 - [ ] `phone`
@@ -1446,6 +1503,7 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [ ] `pizza`
 - [ ] `plane`
 - [ ] `plane-landing`
+- [ ] `plane-off`
 - [ ] `plane-takeoff`
 - [ ] `plant-pot`
 - [ ] `play-off`
@@ -1502,8 +1560,10 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [ ] `rectangle-ellipsis`
 - [ ] `rectangle-goggles`
 - [ ] `rectangle-horizontal`
-- [ ] `rectangle-landscape-play`
+- [ ] `rectangle-horizontal-play`
+- [ ] `rectangle-horizontal-plus`
 - [ ] `rectangle-vertical`
+- [ ] `rectangle-vertical-arrow-down`
 - [ ] `recycle`
 - [ ] `redo`
 - [ ] `redo-dot`
@@ -1541,6 +1601,8 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [ ] `route-off`
 - [ ] `router`
 - [ ] `rows-2`
+- [ ] `rows-2-plus-bottom`
+- [ ] `rows-2-plus-top`
 - [ ] `rows-3`
 - [ ] `rows-4`
 - [ ] `rss`
@@ -1581,12 +1643,14 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [ ] `screen-share`
 - [ ] `screen-share-off`
 - [ ] `screw`
+- [ ] `screwdriver`
 - [ ] `scroll`
 - [ ] `scroll-text`
 - [ ] `search-check`
 - [ ] `search-code`
 - [ ] `search-exclamation-point`
 - [ ] `search-slash`
+- [ ] `search-sparkles`
 - [ ] `search-x`
 - [ ] `section`
 - [ ] `send`
@@ -1640,6 +1704,7 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [ ] `shrink`
 - [ ] `shrub`
 - [ ] `shuffle`
+- [ ] `shuttlecock`
 - [ ] `sigma`
 - [ ] `signal`
 - [ ] `signal-high`
@@ -1775,6 +1840,7 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [ ] `square-letter-y`
 - [ ] `square-letter-z`
 - [ ] `square-library`
+- [ ] `square-list`
 - [ ] `square-menu`
 - [ ] `square-minus`
 - [ ] `square-mouse-pointer`
@@ -1801,14 +1867,21 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [ ] `square-sigma`
 - [ ] `square-slash`
 - [ ] `square-sparkles`
-- [ ] `square-split-horizontal`
-- [ ] `square-split-vertical`
 - [ ] `square-square`
 - [ ] `square-stack`
 - [ ] `square-star`
 - [ ] `square-stop`
 - [ ] `square-terminal`
 - [ ] `square-text`
+- [ ] `square-text-align-bottom-center`
+- [ ] `square-text-align-bottom-left`
+- [ ] `square-text-align-bottom-right`
+- [ ] `square-text-align-middle-center`
+- [ ] `square-text-align-middle-left`
+- [ ] `square-text-align-middle-right`
+- [ ] `square-text-align-top-center`
+- [ ] `square-text-align-top-left`
+- [ ] `square-text-align-top-right`
 - [ ] `square-user`
 - [ ] `square-user-round`
 - [ ] `square-x`
@@ -1819,6 +1892,8 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [ ] `squircle`
 - [ ] `squircle-dashed`
 - [ ] `squirrel`
+- [ ] `stairs-arrow-down-left`
+- [ ] `stairs-arrow-up-right`
 - [ ] `stamp`
 - [ ] `star-check`
 - [ ] `star-half`
@@ -1826,6 +1901,7 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [ ] `star-off`
 - [ ] `star-plus`
 - [ ] `star-x`
+- [ ] `steering-wheel`
 - [ ] `step-back`
 - [ ] `step-forward`
 - [ ] `stethoscope`
@@ -1871,6 +1947,7 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [ ] `table-of-contents`
 - [ ] `table-properties`
 - [ ] `table-rows-split`
+- [ ] `table-tennis`
 - [ ] `tablet`
 - [ ] `tablet-smartphone`
 - [ ] `tablets`
@@ -1886,6 +1963,7 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [ ] `tangent`
 - [ ] `target`
 - [ ] `telescope`
+- [ ] `tennis-ball`
 - [ ] `tent`
 - [ ] `tent-tree`
 - [ ] `terminal`
@@ -1946,9 +2024,11 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [ ] `trailer`
 - [ ] `train-front`
 - [ ] `train-front-tunnel`
+- [ ] `train-high-speed`
 - [ ] `train-track`
 - [ ] `tram-front`
 - [ ] `transgender`
+- [ ] `trash-leaf`
 - [ ] `trash-off`
 - [ ] `tree-deciduous`
 - [ ] `tree-palm`
@@ -1980,8 +2060,6 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [ ] `undo-dot`
 - [ ] `ungroup`
 - [ ] `university`
-- [ ] `unlink`
-- [ ] `unlink-2`
 - [ ] `unplug`
 - [ ] `upload`
 - [ ] `usb`
@@ -2010,6 +2088,7 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [ ] `user-round-search`
 - [ ] `user-round-shield`
 - [ ] `user-round-star`
+- [ ] `user-round-stethoscope`
 - [ ] `user-round-x`
 - [ ] `user-search`
 - [ ] `user-shield`
@@ -2039,6 +2118,7 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [ ] `virus`
 - [ ] `virus-off`
 - [ ] `voicemail`
+- [ ] `volcano`
 - [ ] `volleyball`
 - [ ] `volume`
 - [ ] `volume-1`
@@ -2109,7 +2189,8 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [ ] `zoom-in`
 - [ ] `zoom-out`
 
-## ➖ Potentially Removed Icons (33)
+## ➖ Potentially Removed Icons (35)
+- [ ] `accessibility`
 - [ ] `album`
 - [ ] `align-center`
 - [ ] `align-justify`
@@ -2120,6 +2201,7 @@ Generated on 2026-12-14T05:29:09.201288Z UTC.
 - [ ] `archive-restore`
 - [ ] `badge-alert`
 - [ ] `battery-warning`
+- [ ] `bike`
 - [ ] `bold`
 - [ ] `book-alert`
 - [ ] `book-marked`
