@@ -1,3 +1,11 @@
+## 0.57.0
+
+#### New icons
+
+* Added 37 animated Lucide icons from `ice-cream-bowl` through `keyboard-off`, including image controls, ID cards, currency symbols, and keys.
+* Exported all 37 icons and added them to the searchable demo and animation tests.
+* Updated the Lucide coverage checklist.
+
 ## 0.56.0
 
 #### New icons
