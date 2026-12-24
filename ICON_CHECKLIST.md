@@ -1,7 +1,7 @@
 # Lucide Icons Checklist
-Generated on 2026-12-16T08:57:10.632292Z UTC.
+Generated on 2026-12-24T04:54:01.790724Z UTC.
 
-## ✅ Existing Icons (1054)
+## ✅ Existing Icons (1091)
 - [x] `a-arrow-down`
 - [x] `a-arrow-up`
 - [x] `a-large-small`
@@ -1026,7 +1026,44 @@ Generated on 2026-12-16T08:57:10.632292Z UTC.
 - [x] `house-plus-center`
 - [x] `house-wifi`
 - [x] `houses`
+- [x] `ice-cream-bowl`
+- [x] `ice-cream-cone`
+- [x] `ice-skate`
+- [x] `id-card`
+- [x] `id-card-lanyard`
+- [x] `image`
+- [x] `image-down`
+- [x] `image-exclamation-point`
+- [x] `image-minus`
+- [x] `image-off`
+- [x] `image-play`
+- [x] `image-plus`
+- [x] `image-sparkles`
+- [x] `image-up`
+- [x] `image-upscale`
+- [x] `images`
+- [x] `import`
+- [x] `inbox`
+- [x] `indian-rupee`
+- [x] `infinity`
+- [x] `info`
+- [x] `inspection-panel`
+- [x] `italic`
+- [x] `iteration-ccw`
+- [x] `iteration-cw`
+- [x] `iv-bag`
+- [x] `jacket`
+- [x] `japanese-yen`
+- [x] `joystick`
+- [x] `kanban`
+- [x] `kayak`
+- [x] `kazakh-tenge`
+- [x] `key`
+- [x] `key-round`
+- [x] `key-square`
 - [x] `keyboard`
+- [x] `keyboard-music`
+- [x] `keyboard-off`
 - [x] `layers`
 - [x] `map`
 - [x] `map-minus`
@@ -1057,44 +1094,7 @@ Generated on 2026-12-16T08:57:10.632292Z UTC.
 - [x] `venus`
 - [x] `x`
 
-## ➕ New Icons to Add (1130)
-- [ ] `ice-cream-bowl`
-- [ ] `ice-cream-cone`
-- [ ] `ice-skate`
-- [ ] `id-card`
-- [ ] `id-card-lanyard`
-- [ ] `image`
-- [ ] `image-down`
-- [ ] `image-exclamation-point`
-- [ ] `image-minus`
-- [ ] `image-off`
-- [ ] `image-play`
-- [ ] `image-plus`
-- [ ] `image-sparkles`
-- [ ] `image-up`
-- [ ] `image-upscale`
-- [ ] `images`
-- [ ] `import`
-- [ ] `inbox`
-- [ ] `indian-rupee`
-- [ ] `infinity`
-- [ ] `info`
-- [ ] `inspection-panel`
-- [ ] `italic`
-- [ ] `iteration-ccw`
-- [ ] `iteration-cw`
-- [ ] `iv-bag`
-- [ ] `jacket`
-- [ ] `japanese-yen`
-- [ ] `joystick`
-- [ ] `kanban`
-- [ ] `kayak`
-- [ ] `kazakh-tenge`
-- [ ] `key`
-- [ ] `key-round`
-- [ ] `key-square`
-- [ ] `keyboard-music`
-- [ ] `keyboard-off`
+## ➕ New Icons to Add (1093)
 - [ ] `lambda`
 - [ ] `lamp`
 - [ ] `lamp-ceiling`

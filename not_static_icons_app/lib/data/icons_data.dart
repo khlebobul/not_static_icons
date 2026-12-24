@@ -1,4 +1,4 @@
-import 'package:flutter/widgets.dart';
+import 'package:flutter/widgets.dart' hide ImageIcon;
 import 'package:not_static_icons/not_static_icons.dart';
 
 class IconData {
@@ -1468,6 +1468,46 @@ final List<IconData> icons = [
   IconData(name: 'house-plus', widget: HousePlusIcon(size: 40)),
   IconData(name: 'house-wifi', widget: HouseWifiIcon(size: 40)),
   IconData(name: 'houses', widget: HousesIcon(size: 40)),
+  IconData(name: 'ice-cream-bowl', widget: IceCreamBowlIcon(size: 40)),
+  IconData(name: 'ice-cream-cone', widget: IceCreamConeIcon(size: 40)),
+  IconData(name: 'ice-skate', widget: IceSkateIcon(size: 40)),
+  IconData(name: 'id-card', widget: IdCardIcon(size: 40)),
+  IconData(name: 'id-card-lanyard', widget: IdCardLanyardIcon(size: 40)),
+  IconData(name: 'image', widget: ImageIcon(size: 40)),
+  IconData(name: 'image-down', widget: ImageDownIcon(size: 40)),
+  IconData(
+    name: 'image-exclamation-point',
+    widget: ImageExclamationPointIcon(size: 40),
+  ),
+  IconData(name: 'image-minus', widget: ImageMinusIcon(size: 40)),
+  IconData(name: 'image-off', widget: ImageOffIcon(size: 40)),
+  IconData(name: 'image-play', widget: ImagePlayIcon(size: 40)),
+  IconData(name: 'image-plus', widget: ImagePlusIcon(size: 40)),
+  IconData(name: 'image-sparkles', widget: ImageSparklesIcon(size: 40)),
+  IconData(name: 'image-up', widget: ImageUpIcon(size: 40)),
+  IconData(name: 'image-upscale', widget: ImageUpscaleIcon(size: 40)),
+  IconData(name: 'images', widget: ImagesIcon(size: 40)),
+  IconData(name: 'import', widget: ImportIcon(size: 40)),
+  IconData(name: 'inbox', widget: InboxIcon(size: 40)),
+  IconData(name: 'indian-rupee', widget: IndianRupeeIcon(size: 40)),
+  IconData(name: 'infinity', widget: InfinityIcon(size: 40)),
+  IconData(name: 'info', widget: InfoIcon(size: 40)),
+  IconData(name: 'inspection-panel', widget: InspectionPanelIcon(size: 40)),
+  IconData(name: 'italic', widget: ItalicIcon(size: 40)),
+  IconData(name: 'iteration-ccw', widget: IterationCcwIcon(size: 40)),
+  IconData(name: 'iteration-cw', widget: IterationCwIcon(size: 40)),
+  IconData(name: 'iv-bag', widget: IvBagIcon(size: 40)),
+  IconData(name: 'jacket', widget: JacketIcon(size: 40)),
+  IconData(name: 'japanese-yen', widget: JapaneseYenIcon(size: 40)),
+  IconData(name: 'joystick', widget: JoystickIcon(size: 40)),
+  IconData(name: 'kanban', widget: KanbanIcon(size: 40)),
+  IconData(name: 'kayak', widget: KayakIcon(size: 40)),
+  IconData(name: 'kazakh-tenge', widget: KazakhTengeIcon(size: 40)),
+  IconData(name: 'key', widget: KeyIcon(size: 40)),
+  IconData(name: 'key-round', widget: KeyRoundIcon(size: 40)),
+  IconData(name: 'key-square', widget: KeySquareIcon(size: 40)),
+  IconData(name: 'keyboard-music', widget: KeyboardMusicIcon(size: 40)),
+  IconData(name: 'keyboard-off', widget: KeyboardOffIcon(size: 40)),
 
   IconData(
     name: 'app-window-mac-minus',

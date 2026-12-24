@@ -1,7 +1,7 @@
 import 'dart:typed_data';
 import 'dart:ui' as ui;
 
-import 'package:flutter/widgets.dart';
+import 'package:flutter/widgets.dart' hide ImageIcon;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:not_static_icons/not_static_icons.dart';
 
@@ -219,6 +219,43 @@ void main() {
       HousePlusIcon(),
       HouseWifiIcon(),
       HousesIcon(),
+      IceCreamBowlIcon(),
+      IceCreamConeIcon(),
+      IceSkateIcon(),
+      IdCardIcon(),
+      IdCardLanyardIcon(),
+      ImageIcon(),
+      ImageDownIcon(),
+      ImageExclamationPointIcon(),
+      ImageMinusIcon(),
+      ImageOffIcon(),
+      ImagePlayIcon(),
+      ImagePlusIcon(),
+      ImageSparklesIcon(),
+      ImageUpIcon(),
+      ImageUpscaleIcon(),
+      ImagesIcon(),
+      ImportIcon(),
+      InboxIcon(),
+      IndianRupeeIcon(),
+      InfinityIcon(),
+      InfoIcon(),
+      InspectionPanelIcon(),
+      ItalicIcon(),
+      IterationCcwIcon(),
+      IterationCwIcon(),
+      IvBagIcon(),
+      JacketIcon(),
+      JapaneseYenIcon(),
+      JoystickIcon(),
+      KanbanIcon(),
+      KayakIcon(),
+      KazakhTengeIcon(),
+      KeyIcon(),
+      KeyRoundIcon(),
+      KeySquareIcon(),
+      KeyboardMusicIcon(),
+      KeyboardOffIcon(),
       AppWindowMacMinusIcon(),
       AppWindowMacPlusIcon(),
       AppWindowMacXIcon(),
