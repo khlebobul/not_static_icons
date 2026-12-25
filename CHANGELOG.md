@@ -1,3 +1,15 @@
+## 0.58.0
+
+#### New icons
+
+* Added 147 animated Lucide icons, including all 26 letters, lamps, laptops, layouts, links, lists, loaders, and locks.
+* Exported all 147 icons and added them to the searchable demo.
+
+#### Maintenance
+
+* Updated the Lucide coverage checklist and tested that each new icon animates and returns to its initial frame.
+* Updated dependencies in the example and web demo.
+
 ## 0.57.0
 
 #### New icons

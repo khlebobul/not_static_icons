@@ -5,6 +5,7 @@ import 'animated_svg_icon_base.dart';
 enum FolderVariant {
   archive,
   bookmark,
+  box,
   check,
   clock,
   closed,
@@ -136,6 +137,8 @@ class _FolderPainter extends CustomPainter {
       c.drawPath(_closed(t, compact: true), p);
     } else if (variant == FolderVariant.archive) {
       c.drawPath(_archive(), p);
+    } else if (variant == FolderVariant.box) {
+      c.drawPath(_partial(8.25, 8.95), p);
     } else if (variant == FolderVariant.clock) {
       c.drawPath(_partial(7, 8), p);
     } else if (variant == FolderVariant.cog) {
@@ -194,6 +197,38 @@ class _FolderPainter extends CustomPainter {
             ..lineTo(18, 6),
           p,
         );
+        c.restore();
+        break;
+      case FolderVariant.box:
+        c.save();
+        c.translate(0, -1.5 * t);
+        c.drawPath(
+            Path()
+              ..moveTo(12.264, 13.752)
+              ..lineTo(17, 16.5)
+              ..lineTo(21.737, 13.752)
+              ..moveTo(12.995, 13.014)
+              ..arcToPoint(const Offset(12, 14.744),
+                  radius: const Radius.circular(2), clockwise: false)
+              ..lineTo(12, 18.26)
+              ..arcToPoint(const Offset(12.996, 19.99),
+                  radius: const Radius.circular(2), clockwise: false)
+              ..lineTo(15.996, 21.73)
+              ..arcToPoint(const Offset(18.004, 21.73),
+                  radius: const Radius.circular(2), clockwise: false)
+              ..lineTo(21.004, 19.99)
+              ..arcToPoint(const Offset(22, 18.26),
+                  radius: const Radius.circular(2), clockwise: false)
+              ..lineTo(22, 14.743)
+              ..arcToPoint(const Offset(21.005, 13.013),
+                  radius: const Radius.circular(2), clockwise: false)
+              ..lineTo(18.005, 11.271)
+              ..arcToPoint(const Offset(16.113, 11.207),
+                  radius: const Radius.circular(2), clockwise: false)
+              ..close()
+              ..moveTo(17, 16.5)
+              ..lineTo(17, 22),
+            p);
         c.restore();
         break;
       case FolderVariant.check:

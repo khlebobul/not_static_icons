@@ -1,7 +1,7 @@
 # Lucide Icons Checklist
-Generated on 2026-12-24T04:54:01.790724Z UTC.
+Generated on 2026-12-25T21:50:03.628151Z UTC.
 
-## ✅ Existing Icons (1091)
+## ✅ Existing Icons (1238)
 - [x] `a-arrow-down`
 - [x] `a-arrow-up`
 - [x] `a-large-small`
@@ -139,6 +139,7 @@ Generated on 2026-12-24T04:54:01.790724Z UTC.
 - [x] `badge-info`
 - [x] `badge-japanese-yen`
 - [x] `badge-minus`
+- [x] `badge-off`
 - [x] `badge-percent`
 - [x] `badge-plus`
 - [x] `badge-pound-sterling`
@@ -316,7 +317,10 @@ Generated on 2026-12-24T04:54:01.790724Z UTC.
 - [x] `calendar-chevrons-right`
 - [x] `calendar-clock`
 - [x] `calendar-cog`
+- [x] `calendar-day-first`
+- [x] `calendar-day-last`
 - [x] `calendar-days`
+- [x] `calendar-dot`
 - [x] `calendar-fold`
 - [x] `calendar-heart`
 - [x] `calendar-minus`
@@ -348,7 +352,9 @@ Generated on 2026-12-24T04:54:01.790724Z UTC.
 - [x] `car`
 - [x] `car-battery`
 - [x] `car-front`
+- [x] `car-plug`
 - [x] `car-taxi-front`
+- [x] `car-zap`
 - [x] `caravan`
 - [x] `card-sim`
 - [x] `carets-from-axis-dashed-horizontal`
@@ -464,6 +470,7 @@ Generated on 2026-12-24T04:54:01.790724Z UTC.
 - [x] `circle-dashed-check`
 - [x] `circle-divide`
 - [x] `circle-dollar-sign`
+- [x] `circle-dollar-sign-off`
 - [x] `circle-dot`
 - [x] `circle-dot-dashed`
 - [x] `circle-ellipsis`
@@ -517,12 +524,14 @@ Generated on 2026-12-24T04:54:01.790724Z UTC.
 - [x] `circle-slash`
 - [x] `circle-slash-2`
 - [x] `circle-small`
+- [x] `circle-small-off`
 - [x] `circle-speed-lines`
 - [x] `circle-star`
 - [x] `circle-stop`
 - [x] `circle-user`
 - [x] `circle-user-round`
 - [x] `circle-x`
+- [x] `circles-small`
 - [x] `circuit-board`
 - [x] `citrus`
 - [x] `clapperboard`
@@ -562,6 +571,7 @@ Generated on 2026-12-24T04:54:01.790724Z UTC.
 - [x] `clock-exclamation-point`
 - [x] `clock-fading`
 - [x] `clock-plus`
+- [x] `clock-x`
 - [x] `closed-caption`
 - [x] `cloud`
 - [x] `cloud-backup`
@@ -708,6 +718,7 @@ Generated on 2026-12-24T04:54:01.790724Z UTC.
 - [x] `droplets`
 - [x] `drum`
 - [x] `drumstick`
+- [x] `duck`
 - [x] `dumbbell`
 - [x] `ear`
 - [x] `ear-off`
@@ -717,6 +728,7 @@ Generated on 2026-12-24T04:54:01.790724Z UTC.
 - [x] `earth-lock`
 - [x] `eclipse`
 - [x] `egg`
+- [x] `egg-crack`
 - [x] `egg-fried`
 - [x] `egg-off`
 - [x] `eighth-note`
@@ -840,6 +852,7 @@ Generated on 2026-12-24T04:54:01.790724Z UTC.
 - [x] `folder`
 - [x] `folder-archive`
 - [x] `folder-bookmark`
+- [x] `folder-box`
 - [x] `folder-check`
 - [x] `folder-clock`
 - [x] `folder-closed`
@@ -962,6 +975,7 @@ Generated on 2026-12-24T04:54:01.790724Z UTC.
 - [x] `ham`
 - [x] `hamburger`
 - [x] `hammer`
+- [x] `hammer-ball-peen`
 - [x] `hand`
 - [x] `hand-coins`
 - [x] `hand-fist`
@@ -1064,7 +1078,140 @@ Generated on 2026-12-24T04:54:01.790724Z UTC.
 - [x] `keyboard`
 - [x] `keyboard-music`
 - [x] `keyboard-off`
+- [x] `lambda`
+- [x] `lamp`
+- [x] `lamp-ceiling`
+- [x] `lamp-desk`
+- [x] `lamp-floor`
+- [x] `lamp-wall-down`
+- [x] `lamp-wall-up`
+- [x] `land-plot`
+- [x] `landmark`
+- [x] `languages`
+- [x] `laptop`
+- [x] `laptop-minimal`
+- [x] `laptop-minimal-check`
+- [x] `laptop-minimal-off`
+- [x] `laptop-minimal-x`
+- [x] `laser`
+- [x] `lasso`
+- [x] `lasso-select`
+- [x] `layer-arrow-down`
+- [x] `layer-arrow-up`
 - [x] `layers`
+- [x] `layers-2`
+- [x] `layers-arrow-down`
+- [x] `layers-arrow-up`
+- [x] `layers-minus`
+- [x] `layers-plus`
+- [x] `layout-arrow-down`
+- [x] `layout-arrow-right`
+- [x] `layout-dashboard`
+- [x] `layout-freeform`
+- [x] `layout-grid`
+- [x] `layout-grid-circles`
+- [x] `layout-grid-plus`
+- [x] `layout-list`
+- [x] `layout-panel-left`
+- [x] `layout-panel-top`
+- [x] `layout-template`
+- [x] `leaf`
+- [x] `leafy-green`
+- [x] `leather`
+- [x] `leather-off`
+- [x] `lectern`
+- [x] `lens`
+- [x] `lens-concave`
+- [x] `lens-convex`
+- [x] `letter-a`
+- [x] `letter-b`
+- [x] `letter-c`
+- [x] `letter-d`
+- [x] `letter-e`
+- [x] `letter-f`
+- [x] `letter-g`
+- [x] `letter-h`
+- [x] `letter-i`
+- [x] `letter-j`
+- [x] `letter-k`
+- [x] `letter-l`
+- [x] `letter-m`
+- [x] `letter-n`
+- [x] `letter-o`
+- [x] `letter-p`
+- [x] `letter-q`
+- [x] `letter-r`
+- [x] `letter-s`
+- [x] `letter-spacing`
+- [x] `letter-t`
+- [x] `letter-u`
+- [x] `letter-v`
+- [x] `letter-w`
+- [x] `letter-x`
+- [x] `letter-y`
+- [x] `letter-z`
+- [x] `letters`
+- [x] `library`
+- [x] `library-big`
+- [x] `life-buoy`
+- [x] `ligature`
+- [x] `lightbulb`
+- [x] `lightbulb-off`
+- [x] `lighthouse`
+- [x] `line-dot-bottom-vertical`
+- [x] `line-dot-left-horizontal`
+- [x] `line-dot-right-horizontal`
+- [x] `line-dot-top-vertical`
+- [x] `line-height`
+- [x] `line-squiggle`
+- [x] `line-style`
+- [x] `link`
+- [x] `link-broken`
+- [x] `link-horizontal`
+- [x] `link-horizontal-broken`
+- [x] `link-horizontal-off`
+- [x] `link-interlocked`
+- [x] `link-off`
+- [x] `list`
+- [x] `list-check`
+- [x] `list-checks`
+- [x] `list-chevrons-down-up`
+- [x] `list-chevrons-up-down`
+- [x] `list-clock`
+- [x] `list-collapse`
+- [x] `list-end`
+- [x] `list-filter`
+- [x] `list-filter-plus`
+- [x] `list-indent-decrease`
+- [x] `list-indent-increase`
+- [x] `list-minus`
+- [x] `list-music`
+- [x] `list-ordered`
+- [x] `list-plus`
+- [x] `list-restart`
+- [x] `list-sort-ascending`
+- [x] `list-sort-descending`
+- [x] `list-start`
+- [x] `list-todo`
+- [x] `list-tree`
+- [x] `list-video`
+- [x] `list-x`
+- [x] `list-x-corner`
+- [x] `loader`
+- [x] `loader-circle`
+- [x] `loader-pinwheel`
+- [x] `locate`
+- [x] `locate-fixed`
+- [x] `locate-off`
+- [x] `lock`
+- [x] `lock-keyhole`
+- [x] `lock-keyhole-open`
+- [x] `lock-open`
+- [x] `log-in`
+- [x] `log-out`
+- [x] `logs`
+- [x] `lollipop`
+- [x] `luggage`
 - [x] `map`
 - [x] `map-minus`
 - [x] `map-plus`
@@ -1094,136 +1241,7 @@ Generated on 2026-12-24T04:54:01.790724Z UTC.
 - [x] `venus`
 - [x] `x`
 
-## ➕ New Icons to Add (1093)
-- [ ] `lambda`
-- [ ] `lamp`
-- [ ] `lamp-ceiling`
-- [ ] `lamp-desk`
-- [ ] `lamp-floor`
-- [ ] `lamp-wall-down`
-- [ ] `lamp-wall-up`
-- [ ] `land-plot`
-- [ ] `landmark`
-- [ ] `languages`
-- [ ] `laptop`
-- [ ] `laptop-minimal`
-- [ ] `laptop-minimal-check`
-- [ ] `laser`
-- [ ] `lasso`
-- [ ] `lasso-select`
-- [ ] `layer-arrow-down`
-- [ ] `layer-arrow-up`
-- [ ] `layers-2`
-- [ ] `layers-arrow-down`
-- [ ] `layers-arrow-up`
-- [ ] `layers-minus`
-- [ ] `layers-plus`
-- [ ] `layout-arrow-down`
-- [ ] `layout-arrow-right`
-- [ ] `layout-dashboard`
-- [ ] `layout-freeform`
-- [ ] `layout-grid`
-- [ ] `layout-grid-circles`
-- [ ] `layout-grid-plus`
-- [ ] `layout-list`
-- [ ] `layout-panel-left`
-- [ ] `layout-panel-top`
-- [ ] `layout-template`
-- [ ] `leaf`
-- [ ] `leafy-green`
-- [ ] `lectern`
-- [ ] `lens`
-- [ ] `lens-concave`
-- [ ] `lens-convex`
-- [ ] `letter-a`
-- [ ] `letter-b`
-- [ ] `letter-c`
-- [ ] `letter-d`
-- [ ] `letter-e`
-- [ ] `letter-f`
-- [ ] `letter-g`
-- [ ] `letter-h`
-- [ ] `letter-i`
-- [ ] `letter-j`
-- [ ] `letter-k`
-- [ ] `letter-l`
-- [ ] `letter-m`
-- [ ] `letter-n`
-- [ ] `letter-o`
-- [ ] `letter-p`
-- [ ] `letter-q`
-- [ ] `letter-r`
-- [ ] `letter-s`
-- [ ] `letter-spacing`
-- [ ] `letter-t`
-- [ ] `letter-u`
-- [ ] `letter-v`
-- [ ] `letter-w`
-- [ ] `letter-x`
-- [ ] `letter-y`
-- [ ] `letter-z`
-- [ ] `letters`
-- [ ] `library`
-- [ ] `library-big`
-- [ ] `life-buoy`
-- [ ] `ligature`
-- [ ] `lightbulb`
-- [ ] `lightbulb-off`
-- [ ] `lighthouse`
-- [ ] `line-dot-bottom-vertical`
-- [ ] `line-dot-left-horizontal`
-- [ ] `line-dot-right-horizontal`
-- [ ] `line-dot-top-vertical`
-- [ ] `line-height`
-- [ ] `line-squiggle`
-- [ ] `line-style`
-- [ ] `link`
-- [ ] `link-broken`
-- [ ] `link-horizontal`
-- [ ] `link-horizontal-broken`
-- [ ] `link-horizontal-off`
-- [ ] `link-interlocked`
-- [ ] `link-off`
-- [ ] `list`
-- [ ] `list-check`
-- [ ] `list-checks`
-- [ ] `list-chevrons-down-up`
-- [ ] `list-chevrons-up-down`
-- [ ] `list-clock`
-- [ ] `list-collapse`
-- [ ] `list-end`
-- [ ] `list-filter`
-- [ ] `list-filter-plus`
-- [ ] `list-indent-decrease`
-- [ ] `list-indent-increase`
-- [ ] `list-minus`
-- [ ] `list-music`
-- [ ] `list-ordered`
-- [ ] `list-plus`
-- [ ] `list-restart`
-- [ ] `list-sort-ascending`
-- [ ] `list-sort-descending`
-- [ ] `list-start`
-- [ ] `list-todo`
-- [ ] `list-tree`
-- [ ] `list-video`
-- [ ] `list-x`
-- [ ] `list-x-corner`
-- [ ] `loader`
-- [ ] `loader-circle`
-- [ ] `loader-pinwheel`
-- [ ] `locate`
-- [ ] `locate-fixed`
-- [ ] `locate-off`
-- [ ] `lock`
-- [ ] `lock-keyhole`
-- [ ] `lock-keyhole-open`
-- [ ] `lock-open`
-- [ ] `log-in`
-- [ ] `log-out`
-- [ ] `logs`
-- [ ] `lollipop`
-- [ ] `luggage`
+## ➕ New Icons to Add (974)
 - [ ] `magnet`
 - [ ] `mail`
 - [ ] `mail-badge`
@@ -1443,6 +1461,7 @@ Generated on 2026-12-24T04:54:01.790724Z UTC.
 - [ ] `panels-top-left`
 - [ ] `paper-bag`
 - [ ] `paperclip`
+- [ ] `parallelogram`
 - [ ] `parasol`
 - [ ] `parentheses`
 - [ ] `park`
@@ -1649,6 +1668,7 @@ Generated on 2026-12-24T04:54:01.790724Z UTC.
 - [ ] `search-check`
 - [ ] `search-code`
 - [ ] `search-exclamation-point`
+- [ ] `search-plus`
 - [ ] `search-slash`
 - [ ] `search-sparkles`
 - [ ] `search-x`
@@ -1672,6 +1692,7 @@ Generated on 2026-12-24T04:54:01.790724Z UTC.
 - [ ] `sheet`
 - [ ] `shelving-unit`
 - [ ] `shield`
+- [ ] `shield-arrow-right-enter`
 - [ ] `shield-ban`
 - [ ] `shield-check`
 - [ ] `shield-cog`
@@ -1944,6 +1965,7 @@ Generated on 2026-12-24T04:54:01.790724Z UTC.
 - [ ] `table-cells-merge`
 - [ ] `table-cells-split`
 - [ ] `table-columns-split`
+- [ ] `table-dictionary`
 - [ ] `table-of-contents`
 - [ ] `table-properties`
 - [ ] `table-rows-split`
@@ -1952,6 +1974,7 @@ Generated on 2026-12-24T04:54:01.790724Z UTC.
 - [ ] `tablet-smartphone`
 - [ ] `tablets`
 - [ ] `tag`
+- [ ] `tag-cog`
 - [ ] `tag-plus`
 - [ ] `tag-x`
 - [ ] `tags`
@@ -2042,6 +2065,7 @@ Generated on 2026-12-24T04:54:01.790724Z UTC.
 - [ ] `triangle-exclamation-point`
 - [ ] `triangle-right`
 - [ ] `trophy`
+- [ ] `trowel`
 - [ ] `truck`
 - [ ] `truck-electric`
 - [ ] `tube-lotion`
@@ -2066,6 +2090,7 @@ Generated on 2026-12-24T04:54:01.790724Z UTC.
 - [ ] `usb-c-port`
 - [ ] `user`
 - [ ] `user-check`
+- [ ] `user-clock`
 - [ ] `user-cog`
 - [ ] `user-exclamation-point`
 - [ ] `user-group`
@@ -2074,6 +2099,7 @@ Generated on 2026-12-24T04:54:01.790724Z UTC.
 - [ ] `user-minus`
 - [ ] `user-pen`
 - [ ] `user-plus`
+- [ ] `user-question-mark`
 - [ ] `user-round`
 - [ ] `user-round-arrow-left`
 - [ ] `user-round-check`
@@ -2085,6 +2111,7 @@ Generated on 2026-12-24T04:54:01.790724Z UTC.
 - [ ] `user-round-minus`
 - [ ] `user-round-pen`
 - [ ] `user-round-plus`
+- [ ] `user-round-question-mark`
 - [ ] `user-round-search`
 - [ ] `user-round-shield`
 - [ ] `user-round-star`
@@ -2132,6 +2159,7 @@ Generated on 2026-12-24T04:54:01.790724Z UTC.
 - [ ] `wallpaper`
 - [ ] `wand`
 - [ ] `wand-sparkles`
+- [ ] `wardrobe`
 - [ ] `warehouse`
 - [ ] `warehouse-waves`
 - [ ] `washing-machine`
