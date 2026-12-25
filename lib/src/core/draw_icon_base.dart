@@ -85,3 +85,17 @@ void drawIconPaths(Canvas canvas, Paint paint, Iterable<Path> paths) {
     canvas.drawPath(path, paint);
   }
 }
+
+void drawItalicPaths(
+  Canvas canvas,
+  Paint paint,
+  List<Path> paths,
+  double animationValue,
+) {
+  canvas.save();
+  canvas.translate(0, 12);
+  canvas.skew(-0.18 * iconPulse(animationValue), 0);
+  canvas.translate(0, -12);
+  drawIconPaths(canvas, paint, paths);
+  canvas.restore();
+}

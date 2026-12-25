@@ -1,0 +1,54 @@
+import 'package:flutter/widgets.dart';
+
+import '../core/draw_icon_base.dart';
+
+class LogInIcon extends DrawIconBase {
+  const LogInIcon({
+    super.key,
+    super.size,
+    super.color,
+    super.hoverColor,
+    super.animationDuration,
+    super.strokeWidth,
+    super.reverseOnExit,
+    super.enableTouchInteraction,
+    super.infiniteLoop,
+    super.onTap,
+    super.interactive,
+    super.controller,
+  });
+
+  static final _paths = <Path>[
+    Path()
+      ..moveTo(10, 17)
+      ..lineTo(15, 12)
+      ..lineTo(10, 7),
+    Path()
+      ..moveTo(15, 12)
+      ..lineTo(3, 12),
+    Path()
+      ..moveTo(15, 3)
+      ..lineTo(19, 3)
+      ..arcToPoint(const Offset(21, 5), radius: const Radius.circular(2))
+      ..lineTo(21, 19)
+      ..arcToPoint(const Offset(19, 21), radius: const Radius.circular(2))
+      ..lineTo(15, 21),
+  ];
+
+  @override
+  List<Path> get paths => _paths.map(Path.from).toList();
+
+  @override
+  String get animationDescription => 'Arrow slides in through the door';
+
+  @override
+  void paintIcon(Canvas canvas, Paint paint, double animationValue) {
+    final pulse = iconPulse(animationValue);
+    canvas.drawPath(_paths[2], paint);
+    canvas.save();
+    canvas.translate(2.7 * pulse, 0);
+    canvas.drawPath(_paths[0], paint);
+    canvas.drawPath(_paths[1], paint);
+    canvas.restore();
+  }
+}
