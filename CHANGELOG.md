@@ -1,5 +1,7 @@
 ## Unreleased
 
+## 0.59.0
+
 #### New icons
 
 * Added 149 animated Lucide icons from `magnet` through `move-vertical`, including mail, map pins, messages, microphones, monitors, and movement arrows.
