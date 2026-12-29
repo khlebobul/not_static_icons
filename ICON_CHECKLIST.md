@@ -1,7 +1,7 @@
 # Lucide Icons Checklist
-Generated on 2026-12-25T21:50:03.628151Z UTC.
+Generated on 2026-12-29T05:00:21.157293Z UTC.
 
-## ✅ Existing Icons (1238)
+## ✅ Existing Icons (1387)
 - [x] `a-arrow-down`
 - [x] `a-arrow-up`
 - [x] `a-large-small`
@@ -1212,12 +1212,161 @@ Generated on 2026-12-25T21:50:03.628151Z UTC.
 - [x] `logs`
 - [x] `lollipop`
 - [x] `luggage`
+- [x] `magnet`
+- [x] `mail`
+- [x] `mail-badge`
+- [x] `mail-check`
+- [x] `mail-clock`
+- [x] `mail-dot`
+- [x] `mail-exclamation-point`
+- [x] `mail-minus`
+- [x] `mail-open`
+- [x] `mail-pen`
+- [x] `mail-plus`
+- [x] `mail-question-mark`
+- [x] `mail-search`
+- [x] `mail-send`
+- [x] `mail-x`
+- [x] `mailbox`
+- [x] `mails`
+- [x] `mango`
 - [x] `map`
 - [x] `map-minus`
+- [x] `map-pin`
+- [x] `map-pin-check`
+- [x] `map-pin-check-inside`
+- [x] `map-pin-house`
+- [x] `map-pin-minus`
+- [x] `map-pin-minus-inside`
+- [x] `map-pin-off`
+- [x] `map-pin-pen`
+- [x] `map-pin-plus`
+- [x] `map-pin-plus-inside`
+- [x] `map-pin-search`
+- [x] `map-pin-x`
+- [x] `map-pin-x-inside`
+- [x] `map-pinned`
 - [x] `map-plus`
+- [x] `margin`
+- [x] `margin-bottom`
+- [x] `margin-horizontal`
+- [x] `margin-left`
+- [x] `margin-right`
+- [x] `margin-top`
+- [x] `margin-vertical`
 - [x] `mars`
+- [x] `mars-stroke`
+- [x] `martini`
+- [x] `maximize`
+- [x] `maximize-2`
+- [x] `medal`
+- [x] `megaphone`
+- [x] `megaphone-off`
+- [x] `memory-stick`
+- [x] `menu`
+- [x] `merge`
+- [x] `message-circle`
+- [x] `message-circle-check`
+- [x] `message-circle-code`
+- [x] `message-circle-dashed`
+- [x] `message-circle-dashed-check`
+- [x] `message-circle-exclamation-point`
+- [x] `message-circle-heart`
+- [x] `message-circle-more`
+- [x] `message-circle-off`
+- [x] `message-circle-plus`
+- [x] `message-circle-question-mark`
+- [x] `message-circle-reply`
+- [x] `message-circle-text`
+- [x] `message-circle-x`
+- [x] `message-square`
+- [x] `message-square-check`
+- [x] `message-square-code`
+- [x] `message-square-dashed`
+- [x] `message-square-diff`
+- [x] `message-square-dot`
+- [x] `message-square-exclamation-point`
+- [x] `message-square-heart`
+- [x] `message-square-lock`
+- [x] `message-square-more`
+- [x] `message-square-off`
+- [x] `message-square-plus`
+- [x] `message-square-quote`
+- [x] `message-square-reply`
+- [x] `message-square-share`
+- [x] `message-square-text`
+- [x] `message-square-x`
+- [x] `messages-circle`
+- [x] `messages-square`
+- [x] `metronome`
+- [x] `mic`
+- [x] `mic-audio-lines`
+- [x] `mic-off`
+- [x] `mic-signal`
+- [x] `mic-vocal`
+- [x] `microchip`
+- [x] `microscope`
+- [x] `microwave`
+- [x] `midi-port`
+- [x] `milestone`
+- [x] `milk`
+- [x] `milk-off`
+- [x] `minimize`
+- [x] `minimize-2`
 - [x] `minus`
+- [x] `mirror-rectangular`
+- [x] `mirror-round`
+- [x] `monitor`
+- [x] `monitor-activity`
+- [x] `monitor-check`
+- [x] `monitor-cloud`
+- [x] `monitor-cog`
+- [x] `monitor-dot`
+- [x] `monitor-down`
+- [x] `monitor-off`
+- [x] `monitor-pause`
+- [x] `monitor-pc`
+- [x] `monitor-play`
+- [x] `monitor-smartphone`
+- [x] `monitor-speaker`
+- [x] `monitor-stop`
+- [x] `monitor-up`
+- [x] `monitor-x`
 - [x] `moon`
+- [x] `moon-star`
+- [x] `mop`
+- [x] `mop-sparkles`
+- [x] `moped`
+- [x] `mosque`
+- [x] `motorbike`
+- [x] `mound-shovel`
+- [x] `mountain`
+- [x] `mountain-snow`
+- [x] `mouse`
+- [x] `mouse-left`
+- [x] `mouse-off`
+- [x] `mouse-pointer`
+- [x] `mouse-pointer-2`
+- [x] `mouse-pointer-2-off`
+- [x] `mouse-pointer-ban`
+- [x] `mouse-pointer-click`
+- [x] `mouse-right`
+- [x] `mouth`
+- [x] `mouth-off`
+- [x] `move`
+- [x] `move-3d`
+- [x] `move-diagonal`
+- [x] `move-diagonal-2`
+- [x] `move-down`
+- [x] `move-down-left`
+- [x] `move-down-right`
+- [x] `move-horizontal`
+- [x] `move-left`
+- [x] `move-right`
+- [x] `move-up`
+- [x] `move-up-left`
+- [x] `move-up-right`
+- [x] `move-vertical`
 - [x] `palette`
 - [x] `pause`
 - [x] `play`
@@ -1241,156 +1390,7 @@ Generated on 2026-12-25T21:50:03.628151Z UTC.
 - [x] `venus`
 - [x] `x`
 
-## ➕ New Icons to Add (974)
-- [ ] `magnet`
-- [ ] `mail`
-- [ ] `mail-badge`
-- [ ] `mail-check`
-- [ ] `mail-clock`
-- [ ] `mail-dot`
-- [ ] `mail-exclamation-point`
-- [ ] `mail-minus`
-- [ ] `mail-open`
-- [ ] `mail-pen`
-- [ ] `mail-plus`
-- [ ] `mail-question-mark`
-- [ ] `mail-search`
-- [ ] `mail-send`
-- [ ] `mail-x`
-- [ ] `mailbox`
-- [ ] `mails`
-- [ ] `mango`
-- [ ] `map-pin`
-- [ ] `map-pin-check`
-- [ ] `map-pin-check-inside`
-- [ ] `map-pin-house`
-- [ ] `map-pin-minus`
-- [ ] `map-pin-minus-inside`
-- [ ] `map-pin-off`
-- [ ] `map-pin-pen`
-- [ ] `map-pin-plus`
-- [ ] `map-pin-plus-inside`
-- [ ] `map-pin-search`
-- [ ] `map-pin-x`
-- [ ] `map-pin-x-inside`
-- [ ] `map-pinned`
-- [ ] `margin`
-- [ ] `margin-bottom`
-- [ ] `margin-horizontal`
-- [ ] `margin-left`
-- [ ] `margin-right`
-- [ ] `margin-top`
-- [ ] `margin-vertical`
-- [ ] `mars-stroke`
-- [ ] `martini`
-- [ ] `maximize`
-- [ ] `maximize-2`
-- [ ] `medal`
-- [ ] `megaphone`
-- [ ] `megaphone-off`
-- [ ] `memory-stick`
-- [ ] `menu`
-- [ ] `merge`
-- [ ] `message-circle`
-- [ ] `message-circle-check`
-- [ ] `message-circle-code`
-- [ ] `message-circle-dashed`
-- [ ] `message-circle-dashed-check`
-- [ ] `message-circle-exclamation-point`
-- [ ] `message-circle-heart`
-- [ ] `message-circle-more`
-- [ ] `message-circle-off`
-- [ ] `message-circle-plus`
-- [ ] `message-circle-question-mark`
-- [ ] `message-circle-reply`
-- [ ] `message-circle-text`
-- [ ] `message-circle-x`
-- [ ] `message-square`
-- [ ] `message-square-check`
-- [ ] `message-square-code`
-- [ ] `message-square-dashed`
-- [ ] `message-square-diff`
-- [ ] `message-square-dot`
-- [ ] `message-square-exclamation-point`
-- [ ] `message-square-heart`
-- [ ] `message-square-lock`
-- [ ] `message-square-more`
-- [ ] `message-square-off`
-- [ ] `message-square-plus`
-- [ ] `message-square-quote`
-- [ ] `message-square-reply`
-- [ ] `message-square-share`
-- [ ] `message-square-text`
-- [ ] `message-square-x`
-- [ ] `messages-circle`
-- [ ] `messages-square`
-- [ ] `metronome`
-- [ ] `mic`
-- [ ] `mic-audio-lines`
-- [ ] `mic-off`
-- [ ] `mic-signal`
-- [ ] `mic-vocal`
-- [ ] `microchip`
-- [ ] `microscope`
-- [ ] `microwave`
-- [ ] `midi-port`
-- [ ] `milestone`
-- [ ] `milk`
-- [ ] `milk-off`
-- [ ] `minimize`
-- [ ] `minimize-2`
-- [ ] `mirror-rectangular`
-- [ ] `mirror-round`
-- [ ] `monitor`
-- [ ] `monitor-activity`
-- [ ] `monitor-check`
-- [ ] `monitor-cloud`
-- [ ] `monitor-cog`
-- [ ] `monitor-dot`
-- [ ] `monitor-down`
-- [ ] `monitor-off`
-- [ ] `monitor-pause`
-- [ ] `monitor-pc`
-- [ ] `monitor-play`
-- [ ] `monitor-smartphone`
-- [ ] `monitor-speaker`
-- [ ] `monitor-stop`
-- [ ] `monitor-up`
-- [ ] `monitor-x`
-- [ ] `moon-star`
-- [ ] `mop`
-- [ ] `mop-sparkles`
-- [ ] `moped`
-- [ ] `mosque`
-- [ ] `motorbike`
-- [ ] `mound-shovel`
-- [ ] `mountain`
-- [ ] `mountain-snow`
-- [ ] `mouse`
-- [ ] `mouse-left`
-- [ ] `mouse-off`
-- [ ] `mouse-pointer`
-- [ ] `mouse-pointer-2`
-- [ ] `mouse-pointer-2-off`
-- [ ] `mouse-pointer-ban`
-- [ ] `mouse-pointer-click`
-- [ ] `mouse-right`
-- [ ] `mouth`
-- [ ] `mouth-off`
-- [ ] `move`
-- [ ] `move-3d`
-- [ ] `move-diagonal`
-- [ ] `move-diagonal-2`
-- [ ] `move-down`
-- [ ] `move-down-left`
-- [ ] `move-down-right`
-- [ ] `move-horizontal`
-- [ ] `move-left`
-- [ ] `move-right`
-- [ ] `move-up`
-- [ ] `move-up-left`
-- [ ] `move-up-right`
-- [ ] `move-vertical`
+## ➕ New Icons to Add (825)
 - [ ] `navigation`
 - [ ] `navigation-off`
 - [ ] `navigation-vertical`
