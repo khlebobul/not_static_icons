@@ -1,5 +1,13 @@
 ## Unreleased
 
+## 0.60.0
+
+#### New icons
+
+* Added 159 animated Lucide icons from `navigation` through `pyramid`, including notebooks, packages, panels, people, phones, and printers.
+* Exported all 159 icons and added them to the searchable demo and animation tests.
+* Updated the Lucide coverage checklist.
+
 ## 0.59.0
 
 #### New icons

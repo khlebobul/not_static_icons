@@ -1,7 +1,7 @@
 # Lucide Icons Checklist
-Generated on 2026-12-29T05:00:21.157293Z UTC.
+Generated on 2026-12-30T05:09:49.872832Z UTC.
 
-## ✅ Existing Icons (1387)
+## ✅ Existing Icons (1546)
 - [x] `a-arrow-down`
 - [x] `a-arrow-up`
 - [x] `a-large-small`
@@ -1367,10 +1367,169 @@ Generated on 2026-12-29T05:00:21.157293Z UTC.
 - [x] `move-up-left`
 - [x] `move-up-right`
 - [x] `move-vertical`
+- [x] `navigation`
+- [x] `navigation-off`
+- [x] `navigation-vertical`
+- [x] `navigation-vertical-off`
+- [x] `nepali-rupee`
+- [x] `network`
+- [x] `newspaper`
+- [x] `nfc`
+- [x] `nigerian-naira`
+- [x] `non-binary`
+- [x] `notebook`
+- [x] `notebook-dot`
+- [x] `notebook-pen`
+- [x] `notebook-tabs`
+- [x] `notebook-text`
+- [x] `notepad-text`
+- [x] `notepad-text-dashed`
+- [x] `numbers`
+- [x] `nut`
+- [x] `nut-off`
+- [x] `octagon`
+- [x] `octagon-exclamation-point`
+- [x] `octagon-minus`
+- [x] `octagon-pause`
+- [x] `octagon-x`
+- [x] `omega`
+- [x] `opacity`
+- [x] `option`
+- [x] `orbit`
+- [x] `origami`
+- [x] `package`
+- [x] `package-2`
+- [x] `package-arrow-bend-up-left`
+- [x] `package-check`
+- [x] `package-minus`
+- [x] `package-open`
+- [x] `package-pen`
+- [x] `package-plus`
+- [x] `package-question-mark`
+- [x] `package-search`
+- [x] `package-x`
+- [x] `paint-bucket`
+- [x] `paint-gun`
+- [x] `paint-roller`
+- [x] `paintbrush`
+- [x] `paintbrush-vertical`
 - [x] `palette`
+- [x] `panda`
+- [x] `panel-bottom`
+- [x] `panel-bottom-close`
+- [x] `panel-bottom-dashed`
+- [x] `panel-bottom-open`
+- [x] `panel-left`
+- [x] `panel-left-close`
+- [x] `panel-left-dashed`
+- [x] `panel-left-open`
+- [x] `panel-left-right-dashed`
+- [x] `panel-right`
+- [x] `panel-right-close`
+- [x] `panel-right-dashed`
+- [x] `panel-right-open`
+- [x] `panel-top`
+- [x] `panel-top-bottom-dashed`
+- [x] `panel-top-close`
+- [x] `panel-top-dashed`
+- [x] `panel-top-open`
+- [x] `panels-left-bottom`
+- [x] `panels-right-bottom`
+- [x] `panels-top-left`
+- [x] `paper-bag`
+- [x] `paperclip`
+- [x] `parallelogram`
+- [x] `parasol`
+- [x] `parentheses`
+- [x] `park`
+- [x] `parking-meter`
+- [x] `party-popper`
 - [x] `pause`
+- [x] `paw-print`
+- [x] `pc-case`
+- [x] `pen`
+- [x] `pen-line`
+- [x] `pen-off`
+- [x] `pen-tool`
+- [x] `pencil`
+- [x] `pencil-line`
+- [x] `pencil-off`
+- [x] `pencil-ruler`
+- [x] `pencil-sparkles`
+- [x] `pentagon`
+- [x] `percent`
+- [x] `perfume-bottle`
+- [x] `person`
+- [x] `person-arms-spread`
+- [x] `person-cycling`
+- [x] `person-ellipse`
+- [x] `person-height`
+- [x] `person-running`
+- [x] `person-sitting`
+- [x] `person-swimming`
+- [x] `person-walking`
+- [x] `person-walking-cane`
+- [x] `person-walking-stick`
+- [x] `person-wheelchair`
+- [x] `person-wheelchair-mobility`
+- [x] `persons-holding-hands`
+- [x] `phi`
+- [x] `philippine-peso`
+- [x] `phone`
+- [x] `phone-call`
+- [x] `phone-forwarded`
+- [x] `phone-incoming`
+- [x] `phone-log`
+- [x] `phone-missed`
+- [x] `phone-off`
+- [x] `phone-outgoing`
+- [x] `pi`
+- [x] `piano`
+- [x] `pickaxe`
+- [x] `picture-in-picture`
+- [x] `picture-in-picture-2`
+- [x] `piggy-bank`
+- [x] `pilcrow`
+- [x] `pilcrow-left`
+- [x] `pilcrow-right`
+- [x] `pill`
+- [x] `pill-bottle`
+- [x] `pin`
+- [x] `pin-off`
+- [x] `pipette`
+- [x] `pizza`
+- [x] `plane`
+- [x] `plane-landing`
+- [x] `plane-off`
+- [x] `plane-takeoff`
+- [x] `plant-pot`
 - [x] `play`
+- [x] `play-off`
+- [x] `playing-card`
+- [x] `playing-cards`
+- [x] `playing-cards-fan`
+- [x] `plug`
+- [x] `plug-2`
+- [x] `plug-zap`
 - [x] `plus`
+- [x] `pocket-knife`
+- [x] `podium`
+- [x] `pointer`
+- [x] `pointer-off`
+- [x] `popcorn`
+- [x] `popsicle`
+- [x] `pound-sterling`
+- [x] `power`
+- [x] `power-off`
+- [x] `presentation`
+- [x] `printer`
+- [x] `printer-3d`
+- [x] `printer-check`
+- [x] `printer-x`
+- [x] `projector`
+- [x] `proportions`
+- [x] `puzzle`
+- [x] `pyramid`
 - [x] `redo-2`
 - [x] `repeat`
 - [x] `replace`
@@ -1390,166 +1549,7 @@ Generated on 2026-12-29T05:00:21.157293Z UTC.
 - [x] `venus`
 - [x] `x`
 
-## ➕ New Icons to Add (825)
-- [ ] `navigation`
-- [ ] `navigation-off`
-- [ ] `navigation-vertical`
-- [ ] `navigation-vertical-off`
-- [ ] `nepali-rupee`
-- [ ] `network`
-- [ ] `newspaper`
-- [ ] `nfc`
-- [ ] `nigerian-naira`
-- [ ] `non-binary`
-- [ ] `notebook`
-- [ ] `notebook-dot`
-- [ ] `notebook-pen`
-- [ ] `notebook-tabs`
-- [ ] `notebook-text`
-- [ ] `notepad-text`
-- [ ] `notepad-text-dashed`
-- [ ] `numbers`
-- [ ] `nut`
-- [ ] `nut-off`
-- [ ] `octagon`
-- [ ] `octagon-exclamation-point`
-- [ ] `octagon-minus`
-- [ ] `octagon-pause`
-- [ ] `octagon-x`
-- [ ] `omega`
-- [ ] `opacity`
-- [ ] `option`
-- [ ] `orbit`
-- [ ] `origami`
-- [ ] `package`
-- [ ] `package-2`
-- [ ] `package-arrow-bend-up-left`
-- [ ] `package-check`
-- [ ] `package-minus`
-- [ ] `package-open`
-- [ ] `package-pen`
-- [ ] `package-plus`
-- [ ] `package-question-mark`
-- [ ] `package-search`
-- [ ] `package-x`
-- [ ] `paint-bucket`
-- [ ] `paint-gun`
-- [ ] `paint-roller`
-- [ ] `paintbrush`
-- [ ] `paintbrush-vertical`
-- [ ] `panda`
-- [ ] `panel-bottom`
-- [ ] `panel-bottom-close`
-- [ ] `panel-bottom-dashed`
-- [ ] `panel-bottom-open`
-- [ ] `panel-left`
-- [ ] `panel-left-close`
-- [ ] `panel-left-dashed`
-- [ ] `panel-left-open`
-- [ ] `panel-left-right-dashed`
-- [ ] `panel-right`
-- [ ] `panel-right-close`
-- [ ] `panel-right-dashed`
-- [ ] `panel-right-open`
-- [ ] `panel-top`
-- [ ] `panel-top-bottom-dashed`
-- [ ] `panel-top-close`
-- [ ] `panel-top-dashed`
-- [ ] `panel-top-open`
-- [ ] `panels-left-bottom`
-- [ ] `panels-right-bottom`
-- [ ] `panels-top-left`
-- [ ] `paper-bag`
-- [ ] `paperclip`
-- [ ] `parallelogram`
-- [ ] `parasol`
-- [ ] `parentheses`
-- [ ] `park`
-- [ ] `parking-meter`
-- [ ] `party-popper`
-- [ ] `paw-print`
-- [ ] `pc-case`
-- [ ] `pen`
-- [ ] `pen-line`
-- [ ] `pen-off`
-- [ ] `pen-tool`
-- [ ] `pencil`
-- [ ] `pencil-line`
-- [ ] `pencil-off`
-- [ ] `pencil-ruler`
-- [ ] `pencil-sparkles`
-- [ ] `pentagon`
-- [ ] `percent`
-- [ ] `perfume-bottle`
-- [ ] `person`
-- [ ] `person-arms-spread`
-- [ ] `person-cycling`
-- [ ] `person-ellipse`
-- [ ] `person-height`
-- [ ] `person-running`
-- [ ] `person-sitting`
-- [ ] `person-swimming`
-- [ ] `person-walking`
-- [ ] `person-walking-cane`
-- [ ] `person-walking-stick`
-- [ ] `person-wheelchair`
-- [ ] `person-wheelchair-mobility`
-- [ ] `persons-holding-hands`
-- [ ] `phi`
-- [ ] `philippine-peso`
-- [ ] `phone`
-- [ ] `phone-call`
-- [ ] `phone-forwarded`
-- [ ] `phone-incoming`
-- [ ] `phone-log`
-- [ ] `phone-missed`
-- [ ] `phone-off`
-- [ ] `phone-outgoing`
-- [ ] `pi`
-- [ ] `piano`
-- [ ] `pickaxe`
-- [ ] `picture-in-picture`
-- [ ] `picture-in-picture-2`
-- [ ] `piggy-bank`
-- [ ] `pilcrow`
-- [ ] `pilcrow-left`
-- [ ] `pilcrow-right`
-- [ ] `pill`
-- [ ] `pill-bottle`
-- [ ] `pin`
-- [ ] `pin-off`
-- [ ] `pipette`
-- [ ] `pizza`
-- [ ] `plane`
-- [ ] `plane-landing`
-- [ ] `plane-off`
-- [ ] `plane-takeoff`
-- [ ] `plant-pot`
-- [ ] `play-off`
-- [ ] `playing-card`
-- [ ] `playing-cards`
-- [ ] `playing-cards-fan`
-- [ ] `plug`
-- [ ] `plug-2`
-- [ ] `plug-zap`
-- [ ] `pocket-knife`
-- [ ] `podium`
-- [ ] `pointer`
-- [ ] `pointer-off`
-- [ ] `popcorn`
-- [ ] `popsicle`
-- [ ] `pound-sterling`
-- [ ] `power`
-- [ ] `power-off`
-- [ ] `presentation`
-- [ ] `printer`
-- [ ] `printer-3d`
-- [ ] `printer-check`
-- [ ] `printer-x`
-- [ ] `projector`
-- [ ] `proportions`
-- [ ] `puzzle`
-- [ ] `pyramid`
+## ➕ New Icons to Add (666)
 - [ ] `qr-code`
 - [ ] `question-mark`
 - [ ] `quote`
