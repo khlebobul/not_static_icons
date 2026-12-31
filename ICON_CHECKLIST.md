@@ -1,7 +1,7 @@
 # Lucide Icons Checklist
-Generated on 2026-12-30T05:09:49.872832Z UTC.
+Generated on 2026-12-31T09:43:23.986884Z UTC.
 
-## ✅ Existing Icons (1546)
+## ✅ Existing Icons (1625)
 - [x] `a-arrow-down`
 - [x] `a-arrow-up`
 - [x] `a-large-small`
@@ -1530,11 +1530,90 @@ Generated on 2026-12-30T05:09:49.872832Z UTC.
 - [x] `proportions`
 - [x] `puzzle`
 - [x] `pyramid`
+- [x] `qr-code`
+- [x] `question-mark`
+- [x] `quote`
+- [x] `rabbit`
+- [x] `radar`
+- [x] `radiation`
+- [x] `radical`
+- [x] `radio`
+- [x] `radio-off`
+- [x] `radio-receiver`
+- [x] `radio-tower`
+- [x] `radius`
+- [x] `rainbow`
+- [x] `rat`
+- [x] `ratio`
+- [x] `receipt`
+- [x] `receipt-cent`
+- [x] `receipt-euro`
+- [x] `receipt-indian-rupee`
+- [x] `receipt-japanese-yen`
+- [x] `receipt-pound-sterling`
+- [x] `receipt-russian-ruble`
+- [x] `receipt-swiss-franc`
+- [x] `receipt-text`
+- [x] `receipt-turkish-lira`
+- [x] `rectangle-circle`
+- [x] `rectangle-ellipsis`
+- [x] `rectangle-goggles`
+- [x] `rectangle-horizontal`
+- [x] `rectangle-horizontal-play`
+- [x] `rectangle-horizontal-plus`
+- [x] `rectangle-vertical`
+- [x] `rectangle-vertical-arrow-down`
+- [x] `recycle`
+- [x] `redo`
 - [x] `redo-2`
+- [x] `redo-dot`
+- [x] `refresh-ccw`
+- [x] `refresh-ccw-dot`
+- [x] `refresh-cw`
+- [x] `refresh-cw-off`
+- [x] `refrigerator`
+- [x] `regex`
+- [x] `remove-formatting`
 - [x] `repeat`
+- [x] `repeat-1`
+- [x] `repeat-2`
+- [x] `repeat-off`
 - [x] `replace`
+- [x] `replace-all`
+- [x] `reply`
+- [x] `reply-all`
+- [x] `rewind`
+- [x] `ribbon`
+- [x] `road`
+- [x] `robot-arm`
+- [x] `robot-vacuum`
+- [x] `rocket`
+- [x] `rocking-chair`
+- [x] `roller-coaster`
+- [x] `rose`
+- [x] `rotate-3d`
 - [x] `rotate-ccw`
+- [x] `rotate-ccw-clock`
+- [x] `rotate-ccw-key`
+- [x] `rotate-ccw-square`
 - [x] `rotate-cw`
+- [x] `rotate-cw-clock`
+- [x] `rotate-cw-fading-clock`
+- [x] `rotate-cw-square`
+- [x] `route`
+- [x] `route-arrow-right`
+- [x] `route-off`
+- [x] `router`
+- [x] `rows-2`
+- [x] `rows-2-plus-bottom`
+- [x] `rows-2-plus-top`
+- [x] `rows-3`
+- [x] `rows-4`
+- [x] `rss`
+- [x] `rugby-ball`
+- [x] `ruler`
+- [x] `ruler-dimension-line`
+- [x] `russian-ruble`
 - [x] `sailboat`
 - [x] `search`
 - [x] `shell`
@@ -1549,86 +1628,7 @@ Generated on 2026-12-30T05:09:49.872832Z UTC.
 - [x] `venus`
 - [x] `x`
 
-## ➕ New Icons to Add (666)
-- [ ] `qr-code`
-- [ ] `question-mark`
-- [ ] `quote`
-- [ ] `rabbit`
-- [ ] `radar`
-- [ ] `radiation`
-- [ ] `radical`
-- [ ] `radio`
-- [ ] `radio-off`
-- [ ] `radio-receiver`
-- [ ] `radio-tower`
-- [ ] `radius`
-- [ ] `rainbow`
-- [ ] `rat`
-- [ ] `ratio`
-- [ ] `receipt`
-- [ ] `receipt-cent`
-- [ ] `receipt-euro`
-- [ ] `receipt-indian-rupee`
-- [ ] `receipt-japanese-yen`
-- [ ] `receipt-pound-sterling`
-- [ ] `receipt-russian-ruble`
-- [ ] `receipt-swiss-franc`
-- [ ] `receipt-text`
-- [ ] `receipt-turkish-lira`
-- [ ] `rectangle-circle`
-- [ ] `rectangle-ellipsis`
-- [ ] `rectangle-goggles`
-- [ ] `rectangle-horizontal`
-- [ ] `rectangle-horizontal-play`
-- [ ] `rectangle-horizontal-plus`
-- [ ] `rectangle-vertical`
-- [ ] `rectangle-vertical-arrow-down`
-- [ ] `recycle`
-- [ ] `redo`
-- [ ] `redo-dot`
-- [ ] `refresh-ccw`
-- [ ] `refresh-ccw-dot`
-- [ ] `refresh-cw`
-- [ ] `refresh-cw-off`
-- [ ] `refrigerator`
-- [ ] `regex`
-- [ ] `remove-formatting`
-- [ ] `repeat-1`
-- [ ] `repeat-2`
-- [ ] `repeat-off`
-- [ ] `replace-all`
-- [ ] `reply`
-- [ ] `reply-all`
-- [ ] `rewind`
-- [ ] `ribbon`
-- [ ] `road`
-- [ ] `robot-arm`
-- [ ] `robot-vacuum`
-- [ ] `rocket`
-- [ ] `rocking-chair`
-- [ ] `roller-coaster`
-- [ ] `rose`
-- [ ] `rotate-3d`
-- [ ] `rotate-ccw-clock`
-- [ ] `rotate-ccw-key`
-- [ ] `rotate-ccw-square`
-- [ ] `rotate-cw-clock`
-- [ ] `rotate-cw-fading-clock`
-- [ ] `rotate-cw-square`
-- [ ] `route`
-- [ ] `route-arrow-right`
-- [ ] `route-off`
-- [ ] `router`
-- [ ] `rows-2`
-- [ ] `rows-2-plus-bottom`
-- [ ] `rows-2-plus-top`
-- [ ] `rows-3`
-- [ ] `rows-4`
-- [ ] `rss`
-- [ ] `rugby-ball`
-- [ ] `ruler`
-- [ ] `ruler-dimension-line`
-- [ ] `russian-ruble`
+## ➕ New Icons to Add (587)
 - [ ] `salad`
 - [ ] `sandwich`
 - [ ] `satellite`
