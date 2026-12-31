@@ -73,6 +73,11 @@ class _AnimatedIconsDemoState extends State<AnimatedIconsDemo> {
   }
 
   String _generateIconCodeUrl(String iconName) {
+    if (iconName == 'custom-road') {
+      return Uri.parse(
+        AnimatedIconsStrings.githubIconsBaseUrl,
+      ).resolve('../custom_icons/road_icon.dart').toString();
+    }
     final fileName = '${iconName.replaceAll('-', '_')}_icon.dart';
     return '${AnimatedIconsStrings.githubIconsBaseUrl}$fileName';
   }
@@ -83,6 +88,9 @@ class _AnimatedIconsDemoState extends State<AnimatedIconsDemo> {
   }
 
   String _convertToIconClassName(String kebabCaseName) {
+    if (kebabCaseName == 'road') return 'LucideRoadIcon';
+    if (kebabCaseName == 'custom-road') return 'RoadIcon';
+    if (kebabCaseName == 'rotate-3d') return 'Rotate3DIcon';
     // Convert kebab-case to PascalCase and add 'Icon' suffix
     // e.g., 'activity' -> 'ActivityIcon', 'a-arrow-down' -> 'AArrowDownIcon'
     return '${kebabCaseName.split('-').map((word) => word.isEmpty ? '' : word[0].toUpperCase() + word.substring(1)).join('')}Icon';

@@ -65,6 +65,8 @@ A Lucide icon requires three synchronized entries:
 
 Custom icons use `lib/src/custom_icons/`, `lib/src/all_custom_icons.dart`, and the custom section of the same demo registry.
 
+Lucide `road` uses `LucideRoadIcon` to preserve the existing custom `RoadIcon` API. The demo lists the custom widget as `custom-road` and links to its custom source.
+
 The demo sorts/searches its registry. Its “view code” URL assumes Lucide implementation paths; do not move icon files without updating `AnimatedIconsStrings.githubIconsBaseUrl` usage.
 
 ---

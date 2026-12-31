@@ -1,5 +1,11 @@
 ## Unreleased
 
+#### New icons
+
+* Added 79 animated Lucide icons from `qr-code` through `russian-ruble`, including receipts, radio signals, rotation controls, and routes.
+* Exported all 79 icons, added them to the searchable demo and animation tests, and updated the Lucide coverage checklist.
+* Added `LucideRoadIcon` as `road` in the demo. The existing `RoadIcon` remains available as `custom-road` in the demo.
+
 ## 0.60.0
 
 #### New icons
