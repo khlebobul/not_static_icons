@@ -91,6 +91,7 @@ class _AnimatedIconsDemoState extends State<AnimatedIconsDemo> {
     if (kebabCaseName == 'road') return 'LucideRoadIcon';
     if (kebabCaseName == 'custom-road') return 'RoadIcon';
     if (kebabCaseName == 'rotate-3d') return 'Rotate3DIcon';
+    if (kebabCaseName == 'scale-3d') return 'Scale3DIcon';
     // Convert kebab-case to PascalCase and add 'Icon' suffix
     // e.g., 'activity' -> 'ActivityIcon', 'a-arrow-down' -> 'AArrowDownIcon'
     return '${kebabCaseName.split('-').map((word) => word.isEmpty ? '' : word[0].toUpperCase() + word.substring(1)).join('')}Icon';
