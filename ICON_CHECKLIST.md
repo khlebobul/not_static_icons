@@ -1,7 +1,7 @@
 # Lucide Icons Checklist
-Generated on 2026-12-31T09:43:23.986884Z UTC.
+Generated on 2026-12-31T09:56:31.204197Z UTC.
 
-## ✅ Existing Icons (1625)
+## ✅ Existing Icons (1956)
 - [x] `a-arrow-down`
 - [x] `a-arrow-up`
 - [x] `a-large-small`
@@ -1615,351 +1615,351 @@ Generated on 2026-12-31T09:43:23.986884Z UTC.
 - [x] `ruler-dimension-line`
 - [x] `russian-ruble`
 - [x] `sailboat`
+- [x] `salad`
+- [x] `sandwich`
+- [x] `satellite`
+- [x] `satellite-dish`
+- [x] `saudi-riyal`
+- [x] `save`
+- [x] `save-all`
+- [x] `save-check`
+- [x] `save-off`
+- [x] `save-pen`
+- [x] `save-plus`
+- [x] `scale`
+- [x] `scale-3d`
+- [x] `scaling`
+- [x] `scan`
+- [x] `scan-barcode`
+- [x] `scan-box`
+- [x] `scan-eye`
+- [x] `scan-face`
+- [x] `scan-heart`
+- [x] `scan-line`
+- [x] `scan-qr-code`
+- [x] `scan-search`
+- [x] `scan-square`
+- [x] `scan-text`
+- [x] `school`
+- [x] `scissors`
+- [x] `scissors-line-dashed`
+- [x] `scooter`
+- [x] `scratch-blocks`
+- [x] `screen-share`
+- [x] `screen-share-off`
+- [x] `screw`
+- [x] `screwdriver`
+- [x] `scroll`
+- [x] `scroll-text`
 - [x] `search`
+- [x] `search-check`
+- [x] `search-code`
+- [x] `search-exclamation-point`
+- [x] `search-plus`
+- [x] `search-slash`
+- [x] `search-sparkles`
+- [x] `search-x`
+- [x] `section`
+- [x] `send`
+- [x] `send-horizontal`
+- [x] `send-to-back`
+- [x] `separator-horizontal`
+- [x] `separator-vertical`
+- [x] `server`
+- [x] `server-cog`
+- [x] `server-crash`
+- [x] `server-nas`
+- [x] `server-off`
+- [x] `server-plus`
+- [x] `settings`
+- [x] `settings-2`
+- [x] `shapes`
+- [x] `share`
+- [x] `share-2`
+- [x] `sheet`
 - [x] `shell`
+- [x] `shelving-unit`
+- [x] `shield`
+- [x] `shield-arrow-right-enter`
+- [x] `shield-ban`
+- [x] `shield-check`
+- [x] `shield-cog`
+- [x] `shield-cog-corner`
+- [x] `shield-ellipsis`
+- [x] `shield-exclamation-point`
+- [x] `shield-half`
+- [x] `shield-house`
+- [x] `shield-keyhole`
+- [x] `shield-lock`
+- [x] `shield-minus`
+- [x] `shield-off`
+- [x] `shield-plus`
+- [x] `shield-question-mark`
+- [x] `shield-user`
+- [x] `shield-x`
 - [x] `ship`
+- [x] `ship-cargo`
+- [x] `ship-wheel`
+- [x] `shirt`
+- [x] `shopping-bag`
+- [x] `shopping-basket`
+- [x] `shopping-cart`
+- [x] `shopping-cart-minus`
+- [x] `shopping-cart-plus`
+- [x] `shovel`
+- [x] `shower-head`
+- [x] `shredder`
+- [x] `shrimp`
+- [x] `shrimp-off`
+- [x] `shrink`
+- [x] `shrub`
+- [x] `shuffle`
+- [x] `shuttlecock`
+- [x] `sigma`
+- [x] `signal`
+- [x] `signal-high`
+- [x] `signal-low`
+- [x] `signal-medium`
+- [x] `signal-zero`
+- [x] `signature`
+- [x] `signpost`
+- [x] `signpost-big`
+- [x] `siren`
+- [x] `siren-off`
+- [x] `sixteenth-notes`
+- [x] `skip-back`
+- [x] `skip-forward`
+- [x] `skull`
 - [x] `slash`
+- [x] `slice`
+- [x] `sliders-horizontal`
+- [x] `sliders-vertical`
+- [x] `smartphone`
+- [x] `smartphone-charging`
+- [x] `smartphone-nfc`
+- [x] `smartphone-user-round`
+- [x] `snail`
+- [x] `snowflake`
+- [x] `soap-dispenser-droplet`
+- [x] `sofa`
+- [x] `solar-panel`
+- [x] `soup`
+- [x] `space`
 - [x] `spade`
+- [x] `sparkle`
+- [x] `sparkles`
+- [x] `speaker`
+- [x] `speech`
+- [x] `spell-check`
+- [x] `spell-check-2`
+- [x] `spline`
+- [x] `spline-pointer`
+- [x] `split`
+- [x] `spool`
+- [x] `sport-shoe`
+- [x] `spotlight`
+- [x] `spray-can`
+- [x] `sprout`
+- [x] `square`
+- [x] `square-activity`
+- [x] `square-arrow-down`
+- [x] `square-arrow-down-enter`
+- [x] `square-arrow-down-exit`
+- [x] `square-arrow-down-left`
+- [x] `square-arrow-down-left-enter`
+- [x] `square-arrow-down-left-exit`
+- [x] `square-arrow-down-right`
+- [x] `square-arrow-down-right-enter`
+- [x] `square-arrow-down-right-exit`
+- [x] `square-arrow-left`
+- [x] `square-arrow-left-enter`
+- [x] `square-arrow-left-exit`
+- [x] `square-arrow-right`
+- [x] `square-arrow-right-enter`
+- [x] `square-arrow-right-exit`
+- [x] `square-arrow-up`
+- [x] `square-arrow-up-enter`
+- [x] `square-arrow-up-exit`
+- [x] `square-arrow-up-left`
+- [x] `square-arrow-up-left-enter`
+- [x] `square-arrow-up-left-exit`
+- [x] `square-arrow-up-right`
+- [x] `square-arrow-up-right-enter`
+- [x] `square-arrow-up-right-exit`
+- [x] `square-asterisk`
+- [x] `square-axis-dashed-horizontal`
+- [x] `square-axis-dashed-vertical`
+- [x] `square-axis-horizontal`
+- [x] `square-axis-vertical`
+- [x] `square-bookmark`
+- [x] `square-bottom-dashed-scissors`
+- [x] `square-chart-gantt`
+- [x] `square-check`
+- [x] `square-check-big`
+- [x] `square-chevron-down`
+- [x] `square-chevron-left`
+- [x] `square-chevron-right`
+- [x] `square-chevron-up`
+- [x] `square-chevrons-down`
+- [x] `square-chevrons-left`
+- [x] `square-chevrons-right`
+- [x] `square-chevrons-up`
+- [x] `square-code`
+- [x] `square-dashed`
+- [x] `square-dashed-bottom`
+- [x] `square-dashed-bottom-code`
+- [x] `square-dashed-kanban`
+- [x] `square-dashed-mouse-pointer`
+- [x] `square-dashed-plus`
+- [x] `square-dashed-search`
+- [x] `square-dashed-text`
+- [x] `square-dashed-top-solid`
+- [x] `square-dashed-x`
+- [x] `square-dashed-x-corner`
+- [x] `square-dimensions`
+- [x] `square-divide`
+- [x] `square-dot`
+- [x] `square-equal`
+- [x] `square-exclamation-point`
+- [x] `square-function`
+- [x] `square-kanban`
+- [x] `square-kanban-plus`
+- [x] `square-letter-a`
+- [x] `square-letter-b`
+- [x] `square-letter-c`
+- [x] `square-letter-d`
+- [x] `square-letter-e`
+- [x] `square-letter-f`
+- [x] `square-letter-g`
+- [x] `square-letter-h`
+- [x] `square-letter-i`
+- [x] `square-letter-j`
+- [x] `square-letter-k`
+- [x] `square-letter-l`
+- [x] `square-letter-m`
+- [x] `square-letter-n`
+- [x] `square-letter-o`
+- [x] `square-letter-p`
+- [x] `square-letter-p-off`
+- [x] `square-letter-q`
+- [x] `square-letter-r`
+- [x] `square-letter-s`
+- [x] `square-letter-t`
+- [x] `square-letter-u`
+- [x] `square-letter-v`
+- [x] `square-letter-w`
+- [x] `square-letter-x`
+- [x] `square-letter-y`
+- [x] `square-letter-z`
+- [x] `square-library`
+- [x] `square-list`
+- [x] `square-menu`
+- [x] `square-minus`
+- [x] `square-mouse-pointer`
+- [x] `square-off`
+- [x] `square-padding`
+- [x] `square-padding-bottom`
+- [x] `square-padding-horizontal`
+- [x] `square-padding-left`
+- [x] `square-padding-right`
+- [x] `square-padding-top`
+- [x] `square-padding-vertical`
+- [x] `square-pause`
+- [x] `square-pen`
+- [x] `square-percent`
+- [x] `square-pi`
+- [x] `square-pilcrow`
+- [x] `square-play`
+- [x] `square-plus`
+- [x] `square-plus-corner`
+- [x] `square-power`
+- [x] `square-radical`
+- [x] `square-round-corner`
+- [x] `square-scissors`
+- [x] `square-sigma`
+- [x] `square-slash`
+- [x] `square-sparkles`
+- [x] `square-square`
+- [x] `square-stack`
+- [x] `square-star`
+- [x] `square-stop`
+- [x] `square-terminal`
+- [x] `square-text`
+- [x] `square-text-align-bottom-center`
+- [x] `square-text-align-bottom-left`
+- [x] `square-text-align-bottom-right`
+- [x] `square-text-align-middle-center`
+- [x] `square-text-align-middle-left`
+- [x] `square-text-align-middle-right`
+- [x] `square-text-align-top-center`
+- [x] `square-text-align-top-left`
+- [x] `square-text-align-top-right`
+- [x] `square-user`
+- [x] `square-user-round`
+- [x] `square-x`
+- [x] `squares-exclude`
+- [x] `squares-intersect`
+- [x] `squares-subtract`
+- [x] `squares-unite`
+- [x] `squircle`
+- [x] `squircle-dashed`
+- [x] `squirrel`
+- [x] `stairs-arrow-down-left`
+- [x] `stairs-arrow-up-right`
+- [x] `stamp`
 - [x] `star`
+- [x] `star-check`
+- [x] `star-half`
+- [x] `star-minus`
+- [x] `star-off`
+- [x] `star-plus`
+- [x] `star-x`
+- [x] `steering-wheel`
+- [x] `step-back`
+- [x] `step-forward`
+- [x] `stethoscope`
+- [x] `sticker`
+- [x] `sticky-note`
+- [x] `sticky-note-check`
+- [x] `sticky-note-minus`
+- [x] `sticky-note-off`
+- [x] `sticky-note-plus`
+- [x] `sticky-note-x`
+- [x] `sticky-notes`
+- [x] `stone`
+- [x] `store`
+- [x] `stretch-horizontal`
+- [x] `stretch-vertical`
+- [x] `strikethrough`
+- [x] `stroke-line-cap-butt`
+- [x] `stroke-line-cap-round`
+- [x] `stroke-line-cap-square`
+- [x] `stroke-line-join-bevel`
+- [x] `stroke-line-join-miter`
+- [x] `stroke-line-join-round`
+- [x] `stroke-width`
+- [x] `subscript`
+- [x] `summary`
 - [x] `sun`
+- [x] `sun-dim`
+- [x] `sun-medium`
+- [x] `sun-moon`
+- [x] `sun-snow`
+- [x] `sunrise`
+- [x] `sunset`
+- [x] `superscript`
+- [x] `swatch-book`
+- [x] `swiss-franc`
+- [x] `switch-camera`
+- [x] `sword`
 - [x] `swords`
+- [x] `syringe`
 - [x] `trash`
 - [x] `undo-2`
 - [x] `venus`
 - [x] `x`
 
-## ➕ New Icons to Add (587)
-- [ ] `salad`
-- [ ] `sandwich`
-- [ ] `satellite`
-- [ ] `satellite-dish`
-- [ ] `saudi-riyal`
-- [ ] `save`
-- [ ] `save-all`
-- [ ] `save-check`
-- [ ] `save-off`
-- [ ] `save-pen`
-- [ ] `save-plus`
-- [ ] `scale`
-- [ ] `scale-3d`
-- [ ] `scaling`
-- [ ] `scan`
-- [ ] `scan-barcode`
-- [ ] `scan-box`
-- [ ] `scan-eye`
-- [ ] `scan-face`
-- [ ] `scan-heart`
-- [ ] `scan-line`
-- [ ] `scan-qr-code`
-- [ ] `scan-search`
-- [ ] `scan-square`
-- [ ] `scan-text`
-- [ ] `school`
-- [ ] `scissors`
-- [ ] `scissors-line-dashed`
-- [ ] `scooter`
-- [ ] `scratch-blocks`
-- [ ] `screen-share`
-- [ ] `screen-share-off`
-- [ ] `screw`
-- [ ] `screwdriver`
-- [ ] `scroll`
-- [ ] `scroll-text`
-- [ ] `search-check`
-- [ ] `search-code`
-- [ ] `search-exclamation-point`
-- [ ] `search-plus`
-- [ ] `search-slash`
-- [ ] `search-sparkles`
-- [ ] `search-x`
-- [ ] `section`
-- [ ] `send`
-- [ ] `send-horizontal`
-- [ ] `send-to-back`
-- [ ] `separator-horizontal`
-- [ ] `separator-vertical`
-- [ ] `server`
-- [ ] `server-cog`
-- [ ] `server-crash`
-- [ ] `server-nas`
-- [ ] `server-off`
-- [ ] `server-plus`
-- [ ] `settings`
-- [ ] `settings-2`
-- [ ] `shapes`
-- [ ] `share`
-- [ ] `share-2`
-- [ ] `sheet`
-- [ ] `shelving-unit`
-- [ ] `shield`
-- [ ] `shield-arrow-right-enter`
-- [ ] `shield-ban`
-- [ ] `shield-check`
-- [ ] `shield-cog`
-- [ ] `shield-cog-corner`
-- [ ] `shield-ellipsis`
-- [ ] `shield-exclamation-point`
-- [ ] `shield-half`
-- [ ] `shield-house`
-- [ ] `shield-keyhole`
-- [ ] `shield-lock`
-- [ ] `shield-minus`
-- [ ] `shield-off`
-- [ ] `shield-plus`
-- [ ] `shield-question-mark`
-- [ ] `shield-user`
-- [ ] `shield-x`
-- [ ] `ship-cargo`
-- [ ] `ship-wheel`
-- [ ] `shirt`
-- [ ] `shopping-bag`
-- [ ] `shopping-basket`
-- [ ] `shopping-cart`
-- [ ] `shopping-cart-minus`
-- [ ] `shopping-cart-plus`
-- [ ] `shovel`
-- [ ] `shower-head`
-- [ ] `shredder`
-- [ ] `shrimp`
-- [ ] `shrimp-off`
-- [ ] `shrink`
-- [ ] `shrub`
-- [ ] `shuffle`
-- [ ] `shuttlecock`
-- [ ] `sigma`
-- [ ] `signal`
-- [ ] `signal-high`
-- [ ] `signal-low`
-- [ ] `signal-medium`
-- [ ] `signal-zero`
-- [ ] `signature`
-- [ ] `signpost`
-- [ ] `signpost-big`
-- [ ] `siren`
-- [ ] `siren-off`
-- [ ] `sixteenth-notes`
-- [ ] `skip-back`
-- [ ] `skip-forward`
-- [ ] `skull`
-- [ ] `slice`
-- [ ] `sliders-horizontal`
-- [ ] `sliders-vertical`
-- [ ] `smartphone`
-- [ ] `smartphone-charging`
-- [ ] `smartphone-nfc`
-- [ ] `smartphone-user-round`
-- [ ] `snail`
-- [ ] `snowflake`
-- [ ] `soap-dispenser-droplet`
-- [ ] `sofa`
-- [ ] `solar-panel`
-- [ ] `soup`
-- [ ] `space`
-- [ ] `sparkle`
-- [ ] `sparkles`
-- [ ] `speaker`
-- [ ] `speech`
-- [ ] `spell-check`
-- [ ] `spell-check-2`
-- [ ] `spline`
-- [ ] `spline-pointer`
-- [ ] `split`
-- [ ] `spool`
-- [ ] `sport-shoe`
-- [ ] `spotlight`
-- [ ] `spray-can`
-- [ ] `sprout`
-- [ ] `square`
-- [ ] `square-activity`
-- [ ] `square-arrow-down`
-- [ ] `square-arrow-down-enter`
-- [ ] `square-arrow-down-exit`
-- [ ] `square-arrow-down-left`
-- [ ] `square-arrow-down-left-enter`
-- [ ] `square-arrow-down-left-exit`
-- [ ] `square-arrow-down-right`
-- [ ] `square-arrow-down-right-enter`
-- [ ] `square-arrow-down-right-exit`
-- [ ] `square-arrow-left`
-- [ ] `square-arrow-left-enter`
-- [ ] `square-arrow-left-exit`
-- [ ] `square-arrow-right`
-- [ ] `square-arrow-right-enter`
-- [ ] `square-arrow-right-exit`
-- [ ] `square-arrow-up`
-- [ ] `square-arrow-up-enter`
-- [ ] `square-arrow-up-exit`
-- [ ] `square-arrow-up-left`
-- [ ] `square-arrow-up-left-enter`
-- [ ] `square-arrow-up-left-exit`
-- [ ] `square-arrow-up-right`
-- [ ] `square-arrow-up-right-enter`
-- [ ] `square-arrow-up-right-exit`
-- [ ] `square-asterisk`
-- [ ] `square-axis-dashed-horizontal`
-- [ ] `square-axis-dashed-vertical`
-- [ ] `square-axis-horizontal`
-- [ ] `square-axis-vertical`
-- [ ] `square-bookmark`
-- [ ] `square-bottom-dashed-scissors`
-- [ ] `square-chart-gantt`
-- [ ] `square-check`
-- [ ] `square-check-big`
-- [ ] `square-chevron-down`
-- [ ] `square-chevron-left`
-- [ ] `square-chevron-right`
-- [ ] `square-chevron-up`
-- [ ] `square-chevrons-down`
-- [ ] `square-chevrons-left`
-- [ ] `square-chevrons-right`
-- [ ] `square-chevrons-up`
-- [ ] `square-code`
-- [ ] `square-dashed`
-- [ ] `square-dashed-bottom`
-- [ ] `square-dashed-bottom-code`
-- [ ] `square-dashed-kanban`
-- [ ] `square-dashed-mouse-pointer`
-- [ ] `square-dashed-plus`
-- [ ] `square-dashed-search`
-- [ ] `square-dashed-text`
-- [ ] `square-dashed-top-solid`
-- [ ] `square-dashed-x`
-- [ ] `square-dashed-x-corner`
-- [ ] `square-dimensions`
-- [ ] `square-divide`
-- [ ] `square-dot`
-- [ ] `square-equal`
-- [ ] `square-exclamation-point`
-- [ ] `square-function`
-- [ ] `square-kanban`
-- [ ] `square-kanban-plus`
-- [ ] `square-letter-a`
-- [ ] `square-letter-b`
-- [ ] `square-letter-c`
-- [ ] `square-letter-d`
-- [ ] `square-letter-e`
-- [ ] `square-letter-f`
-- [ ] `square-letter-g`
-- [ ] `square-letter-h`
-- [ ] `square-letter-i`
-- [ ] `square-letter-j`
-- [ ] `square-letter-k`
-- [ ] `square-letter-l`
-- [ ] `square-letter-m`
-- [ ] `square-letter-n`
-- [ ] `square-letter-o`
-- [ ] `square-letter-p`
-- [ ] `square-letter-p-off`
-- [ ] `square-letter-q`
-- [ ] `square-letter-r`
-- [ ] `square-letter-s`
-- [ ] `square-letter-t`
-- [ ] `square-letter-u`
-- [ ] `square-letter-v`
-- [ ] `square-letter-w`
-- [ ] `square-letter-x`
-- [ ] `square-letter-y`
-- [ ] `square-letter-z`
-- [ ] `square-library`
-- [ ] `square-list`
-- [ ] `square-menu`
-- [ ] `square-minus`
-- [ ] `square-mouse-pointer`
-- [ ] `square-off`
-- [ ] `square-padding`
-- [ ] `square-padding-bottom`
-- [ ] `square-padding-horizontal`
-- [ ] `square-padding-left`
-- [ ] `square-padding-right`
-- [ ] `square-padding-top`
-- [ ] `square-padding-vertical`
-- [ ] `square-pause`
-- [ ] `square-pen`
-- [ ] `square-percent`
-- [ ] `square-pi`
-- [ ] `square-pilcrow`
-- [ ] `square-play`
-- [ ] `square-plus`
-- [ ] `square-plus-corner`
-- [ ] `square-power`
-- [ ] `square-radical`
-- [ ] `square-round-corner`
-- [ ] `square-scissors`
-- [ ] `square-sigma`
-- [ ] `square-slash`
-- [ ] `square-sparkles`
-- [ ] `square-square`
-- [ ] `square-stack`
-- [ ] `square-star`
-- [ ] `square-stop`
-- [ ] `square-terminal`
-- [ ] `square-text`
-- [ ] `square-text-align-bottom-center`
-- [ ] `square-text-align-bottom-left`
-- [ ] `square-text-align-bottom-right`
-- [ ] `square-text-align-middle-center`
-- [ ] `square-text-align-middle-left`
-- [ ] `square-text-align-middle-right`
-- [ ] `square-text-align-top-center`
-- [ ] `square-text-align-top-left`
-- [ ] `square-text-align-top-right`
-- [ ] `square-user`
-- [ ] `square-user-round`
-- [ ] `square-x`
-- [ ] `squares-exclude`
-- [ ] `squares-intersect`
-- [ ] `squares-subtract`
-- [ ] `squares-unite`
-- [ ] `squircle`
-- [ ] `squircle-dashed`
-- [ ] `squirrel`
-- [ ] `stairs-arrow-down-left`
-- [ ] `stairs-arrow-up-right`
-- [ ] `stamp`
-- [ ] `star-check`
-- [ ] `star-half`
-- [ ] `star-minus`
-- [ ] `star-off`
-- [ ] `star-plus`
-- [ ] `star-x`
-- [ ] `steering-wheel`
-- [ ] `step-back`
-- [ ] `step-forward`
-- [ ] `stethoscope`
-- [ ] `sticker`
-- [ ] `sticky-note`
-- [ ] `sticky-note-check`
-- [ ] `sticky-note-minus`
-- [ ] `sticky-note-off`
-- [ ] `sticky-note-plus`
-- [ ] `sticky-note-x`
-- [ ] `sticky-notes`
-- [ ] `stone`
-- [ ] `store`
-- [ ] `stretch-horizontal`
-- [ ] `stretch-vertical`
-- [ ] `strikethrough`
-- [ ] `stroke-line-cap-butt`
-- [ ] `stroke-line-cap-round`
-- [ ] `stroke-line-cap-square`
-- [ ] `stroke-line-join-bevel`
-- [ ] `stroke-line-join-miter`
-- [ ] `stroke-line-join-round`
-- [ ] `stroke-width`
-- [ ] `subscript`
-- [ ] `summary`
-- [ ] `sun-dim`
-- [ ] `sun-medium`
-- [ ] `sun-moon`
-- [ ] `sun-snow`
-- [ ] `sunrise`
-- [ ] `sunset`
-- [ ] `superscript`
-- [ ] `swatch-book`
-- [ ] `swiss-franc`
-- [ ] `switch-camera`
-- [ ] `sword`
-- [ ] `syringe`
+## ➕ New Icons to Add (256)
 - [ ] `table`
 - [ ] `table-2`
 - [ ] `table-cells-merge`
